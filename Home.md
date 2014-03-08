@@ -1,1 +1,1 @@
-Welcome to the java-deeplearning wiki!
+Go to http://deeplearning4j.org/
