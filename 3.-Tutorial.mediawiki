@@ -19,13 +19,11 @@ Most of the time, we will be having a number of elements common to any learning 
 == Notation ==
 
 Input data: <math>X_m_n</math>, which is a 2D array with:
-* <math>n</math> ''columns'' (which is the number of observed ''dimensions'')
 * <math>m</math> ''rows'' (which express the number of ``examples``)
-
+* <math>n</math> ''columns'' (which is the number of observed ''dimensions'')
 Output data: <math>Y_m_o</math>, which is another 2D array with:
-* <math>o</math> ''columns'' (which is the number of desired ''outputs'' per ''example'')
 * <math>m</math> ''rows'' (which express the number of ``examples``, same as <math>X</math>)
-
+* <math>o</math> ''columns'' (which is the number of desired ''outputs'' per ''example'')
 == Outline ==
 
 '''Machine Learning'''
