@@ -18,7 +18,7 @@ Most of the time, we will be having a number of elements common to any learning 
 
 = Notation =
 
-In general, <math>X</math> is an array (upper-case) and <math>x</math> or <math>m</math> is a scalar (lower-case). The parameters to learn will be Greek letters like <math>/alpha</math> or <math>/beta</math>.
+In general, <math>X</math> is an array (upper-case) and <math>x</math> or <math>m</math> is a scalar (lower-case). The parameters to learn will be Greek letters like <math>\alpha</math> or <math>\beta</math>.
 
 Input data: <math>X_m_n</math>, which is a 2D array with:
 * <math>m</math> ''rows'' (which express the number of ``examples``)
