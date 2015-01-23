@@ -30,7 +30,11 @@ Output data: <math>Y</math>, which is another 2D array with:
 
 We will express by <math>(X|Y)</math> the matrix built with both <math>X</math> and <math>Y</math> next to each other, resulting in a matrix of <math>m</math> ''rows'' and <math>n+o</math> ''columns''.
 
-An array <math>X</math> can also be expressed as <math>X ^{\epsilon \mathbb{R}(m,n)}</math>, since it is a 2D <math>m</math> by <math>n</math> array.
+An array <math>X</math> can also be expressed as <math>X ^{\epsilon \mathbb{R}(m,n)}</math>, since it is a 2D <math>m</math> by <math>n</math> array, which will be useful for describing multi-dimensional arrays.
+
+If we want to refer to a specific element of an array, <math>X_{i,j}</math> refers to the <math>i</math>th ''row'' and <math>j</math>th ''column''. <math>X_{i,:}</math> will refer to the <math>i</math>th ''row'' of <math>X</math>, whereas <math>X_{:,j}</math> will refer to the <math>j</math>th ''column''. Indexes start with 1.
+
+Expressions like <math>X_{:,a:b}</math> will select the sub-matrix delimited by columns <math>a</math> and <math>b</math>, both included.
 
 = Outline =
 
