@@ -2,15 +2,14 @@
 
 == Data ==
 
-It expects numerical (non-categorical) data (*structured*), even if it's 1=ture and 0=false. We will denote the input data as `Xi`, being `X` an m-dimensional *example* and `i` the example number.
+It expects numerical (non-categorical) data (''structured''), even if it's 1=ture and 0=false.
+The training data set contains the desired outcome, so it is a ''supervised'' training.
 
-The training data set contains the desired outcome, so it is a *supervised* training. We will denote the output data as `Yi`, being `Y` an n-dimensional *outcome* for every example.
-
-It is prudent to extract a random set of examples for *testing* purposes, to see how well the *model* generalizes, although there are all sorts of performance metrics that can describe the model.
+It is prudent to extract a random set of examples for ''testing'' purposes, to see how well the ''model'' generalizes, although there are all sorts of performance metrics that can describe the model.
 
 == Objective ==
 
-We want to be able to predict future values we don't know the outcome of. Being such a simple model, we can also read the model itself and say if there is any correlation at all between input `X` and output `Y`.
+We want to be able to predict future values we don't know the outcome of. Being such a simple model, we can also read the model itself and say if there is any correlation at all between input <math>X</math> and output <math>Y</math>.
 
 == Model ==
 
@@ -19,5 +18,7 @@ It can be expressed in mathematical terms by:
 <math>
 Y =  \beta _0 +  \beta _1 * X
 </math>
+
+
 
 = Logistic Regression =
