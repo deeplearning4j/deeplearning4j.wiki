@@ -20,17 +20,17 @@ Most of the time, we will be having a number of elements common to any learning 
 
 In general, <math>X</math> is an array (upper-case) and <math>x</math> or <math>m</math> is a scalar (lower-case). The parameters to learn will be Greek letters like <math>\alpha</math> or <math>\beta</math>.
 
-Input data: <math>X_m_n</math>, which is a 2D array with:
+Input data: <math>X</math>, which is a 2D array with:
 * <math>m</math> ''rows'' (which express the number of ``examples``)
 * <math>n</math> ''columns'' (which is the number of observed ''dimensions'')
 
-Output data: <math>Y_m_o</math>, which is another 2D array with:
+Output data: <math>Y</math>, which is another 2D array with:
 * <math>m</math> ''rows'' (which express the number of ``examples``, same as <math>X</math>)
 * <math>o</math> ''columns'' (which is the number of desired ''outputs'' per ''example'')
 
 We will express by <math>(X|Y)</math> the matrix built with both <math>X</math> and <math>Y</math> next to each other, resulting in a matrix of <math>m</math> ''rows'' and <math>n+o</math> ''columns''.
 
-
+An array <math>X</math> can also be expressed as <math>X \epsilon \mathbb{R}(m,n)</math>, since it is a 2D <math>m</math> by <math>n</math> array.
 
 = Outline =
 
