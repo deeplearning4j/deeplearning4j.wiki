@@ -19,4 +19,5 @@ It can be expressed in mathematical terms by:
 <math>
 Y =  \beta _0 +  \beta _1 * X
 </math>
+
 ## Logistic Regression
