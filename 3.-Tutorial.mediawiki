@@ -24,7 +24,7 @@ Input data:
 
 '''Machine Learning'''
 
-# [Regression](3.1.-Regression)  
+# [[3.1.-Regression|Regression]]
 #* Linear Regression  
 #* Logistic Regression
 
