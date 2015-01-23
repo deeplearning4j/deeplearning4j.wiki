@@ -1,4 +1,4 @@
-DeepLearning4J is an __open source__ library for Deep Learning algorithms, that can be scaled using CUDA and Hadoop.
+DeepLearning4J is an __open source__ library for __Deep Learning algorithms__, that can be scaled using __GPUs__ and __Hadoop__.
 
 In this wiki you will find collaborative documentation about:
 
