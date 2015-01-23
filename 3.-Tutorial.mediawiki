@@ -18,7 +18,7 @@ Most of the time, we will be having a number of elements common to any learning 
 
 == Notation ==
 
-Input data: 
+Input data: <math>X</math>, which is an m by n matrix
 
 == Outline ==
 
