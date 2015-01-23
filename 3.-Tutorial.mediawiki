@@ -1,4 +1,4 @@
-== Machine Learning vs. Deep Learning ==
+= Machine Learning vs. Deep Learning =
 
 In general, we define '''Machine Learning''' (ML) algorithms as models that follow well defined mathematical descriptions. We can explore their innermost parameters and generally make sense of them.
 
@@ -16,7 +16,7 @@ Most of the time, we will be having a number of elements common to any learning 
 ** ''structure''
 ** ''learning algorithm'', that will modify some ''weights''
 
-== Notation ==
+= Notation =
 
 Input data: <math>X_m_n</math>, which is a 2D array with:
 * <math>m</math> ''rows'' (which express the number of ``examples``)
@@ -24,7 +24,7 @@ Input data: <math>X_m_n</math>, which is a 2D array with:
 Output data: <math>Y_m_o</math>, which is another 2D array with:
 * <math>m</math> ''rows'' (which express the number of ``examples``, same as <math>X</math>)
 * <math>o</math> ''columns'' (which is the number of desired ''outputs'' per ''example'')
-== Outline ==
+= Outline =
 
 '''Machine Learning'''
 
