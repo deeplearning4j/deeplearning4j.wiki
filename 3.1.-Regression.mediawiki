@@ -17,23 +17,23 @@ We want to be able to predict future values we don't know the outcome of. Being 
 
 It can be expressed in mathematical terms by:
 
-<math>\widehat{Y}_{:,o} =  \alpha +  X * \beta_o</math>
+<math>\widehat{Y} =  \alpha +  X * \beta</math>
 
 Where:
 * <math>X^{\mathbb{R}(m,n)}</math>
-* <math>\widehat{Y}_{:,o}^{\mathbb{R}(m,1)}</math>
-* <math>\alpha^{\mathbb{R}(m,1)}</math>
+* <math>\widehat{Y}^{\mathbb{R}(m,o)}</math>
+* <math>\alpha^{\mathbb{R}(m,o)}</math>
 * <math>\beta_o^{\mathbb{R}(n,o)}</math>
 
 == Learning ==
 
-There is a number of different methods to learn the ''weights'' out there. The simplest one is the '''Least Squares''' method (LS), which minimizes the following ''error function'', which is the same as minimizing the average of the norm of the error:
+There is a number of different methods to learn the ''weights'' out there. The simplest one is the '''Least Squares''' method (LS), that minimizes the following ''error function'', which is the same as minimizing the ''average of the norm of the prediction error'':
 
 <math>\sigma = \sum_{i=1}^m |\widehat{Y}_{i,:}-Y_{i,:}|</math>
 
 In a nutshell, the equation you need to run is:
 
-
+<math>\beta = (X^TX)^{-1}X^TY</math>
 
 == Discussion ==
 
