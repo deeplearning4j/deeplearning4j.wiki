@@ -17,21 +17,24 @@ We want to be able to predict future values we don't know the outcome of. Being 
 
 It can be expressed in mathematical terms by:
 
-<math>\widehat{Y} =  \alpha +  X * \beta</math>
+<math>\widehat{Y} =  X * \beta</math>
 
 Where:
 * <math>X^{\mathbb{R}(m,n)}</math>
 * <math>\widehat{Y}^{\mathbb{R}(m,o)}</math>
-* <math>\alpha^{\mathbb{R}(m,o)}</math>
 * <math>\beta_o^{\mathbb{R}(n,o)}</math>
+
+In order to take into account non-centered normal distributions (which is one of the assumptions in the model), we can either remove the mean from every <math>X_{:,j}}</math> and <math>Y_{:,j}}</math> ''stochastic variables'' and then add it up at the end, or we can just create a new <math>\widetilde{X}=(1|X)</math>, being <math>1^{\mathbb{R}(m,1)}</math>.
 
 == Learning ==
 
-There is a number of different methods to learn the ''weights'' out there. The simplest one is the '''Least Squares''' method (LS), that minimizes the following ''error function'', which is the same as minimizing the ''average of the norm of the prediction error'':
+There is a number of different methods to learn the ''weights'' out there. The simplest one is the '''Least Squares''' method (LS). It minimizes the following ''error function'', which is the same as minimizing the ''average of the norm of the prediction error'' for every different ''regressor'' <math>o</math>:
 
-<math>\sigma = \sum_{i=1}^m |\widehat{Y}_{i,:}-Y_{i,:}|</math>
+<math>\sigma_o = \sum_{i=1}^m (\widehat{Y}_{i,o}-Y_{i,o})^2</math>
 
-In a nutshell, the equation you need to run is:
+In a nutshell, we run the following operations:
+
+
 
 <math>\beta = (X^TX)^{-1}X^TY</math>
 
