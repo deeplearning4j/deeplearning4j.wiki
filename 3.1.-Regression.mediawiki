@@ -45,3 +45,13 @@ This is quite a bad predictor most of the time. It cuts the <math>X</math> hyper
 = Logistic Regression =
 
 [[http://media.tumblr.com/tumblr_mdorcxMktg1rw6gvj.png|caption]]
+
+== Data ==
+
+== Objective ==
+
+== Model ==
+
+== Learning ==
+
+== Discussion ==
