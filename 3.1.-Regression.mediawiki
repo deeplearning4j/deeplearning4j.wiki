@@ -24,7 +24,7 @@ Where:
 * <math>\widehat{Y}^{\mathbb{R}(m,o)}</math>
 * <math>\beta_o^{\mathbb{R}(n,o)}</math>
 
-In order to take into account non-centered normal distributions (which is one of the assumptions in the model), we can either remove the mean from every <math>X_{:,j}}</math> and <math>Y_{:,j}}</math> ''stochastic variables'' and then add it up at the end, or we can just create a new <math>\widetilde{X}=(1|X)</math>, being <math>1^{\mathbb{R}(m,1)}</math>.
+In order to take into account non-centered normal distributions (which is one of the assumptions in the model), we can either remove the mean from every <math>X_{:,n}}</math> and <math>Y_{:,o}}</math> (<math>n+o</math>) ''stochastic variables'' and then add it up at the end, or we can just create a new <math>\widetilde{X}=(1|X)</math>, being <math>1^{\mathbb{R}(m,1)}</math>.
 
 == Learning ==
 
