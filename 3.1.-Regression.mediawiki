@@ -42,6 +42,12 @@ This model cuts the <math>X</math> hyperspace with a hyperplane, where all the '
 
 A common practice is to add extra columns to <math>X</math> by making non-linear transformations of one or more of the previously existing variables. This leads on the one hand to a combinatory explosion of possibilities, and on the other hand to an even greater explosion of computational time requirements.
 
+== Further reading ==
+
+* [[http://en.wikipedia.org/wiki/Linear_regression|Linear Regression - Wikipedia]]
+* [[http://en.wikipedia.org/wiki/Ordinary_least_squares|Ordinary Least Squares - Wikipedia]]
+
+
 = Logistic Regression =
 
 [[http://media.tumblr.com/tumblr_mdorcxMktg1rw6gvj.png|caption]]
