@@ -15,10 +15,15 @@ We want to be able to predict future values we don't know the outcome of. Being 
 
 It can be expressed in mathematical terms by:
 
-<math>
-Y =  \beta _0 +  \beta _1 * X
-</math>
+<math>\widehat{Y} =  \alpha +  X</math> * \beta
 
+Where:
+* <math>X^{\epsilon \mathbb{R}(m,n)}</math>
+* <math>\widehat{Y}^{\epsilon \mathbb{R}(m,o)}</math>
+* <math>\alpha^{\epsilon \mathbb{R}(m,o)}</math>
+* <math>\beta^{\epsilon \mathbb{R}(o,m)}</math>
 
+=== Learning ===
 
+The point now is to define how to modify <math>\alpha</math> and <math>\beta</math> to best describe 
 = Logistic Regression =
