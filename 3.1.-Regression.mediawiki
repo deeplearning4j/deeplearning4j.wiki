@@ -1,5 +1,7 @@
 = Linear Regression =
 
+[[File:http://upload.wikimedia.org/wikipedia/commons/3/3a/Linear_regression.svg|caption]]
+
 == Data ==
 
 It expects numerical (non-categorical) data (''structured''), even if it's 1=ture and 0=false.
@@ -23,14 +25,18 @@ Where:
 * <math>\alpha^{\epsilon \mathbb{R}(m,o)}</math>
 * <math>\beta^{\epsilon \mathbb{R}(o,m)}</math>
 
-== Cost function ==
+== Learning ==
 
-The point now is to define how to modify <math>\alpha</math> and <math>\beta</math> to best describe <math>Y</math> and, more importantly, what our '''cost function''' will be. In our case, the cost function to minimize is:
+There is a number of different methods to learn the ''weights'' out there. The simplest one is the '''Least Squares''' method (LS), which minimizes the following ''error function'', which is the same as minimizing the average of the norm of the error:
 
 <math>\sigma = \sum_{i=1}^m |\widehat{Y}_{i,:}-Y_{i,:}|</math>
 
-== Learning ==
+In a nutshell, the equation you need to run is:
 
 
+
+== Discussion ==
+
+This is quite a bad predictor most of the time. It cuts the <math>X</math> hyperspace with a hyperplane, where all the 'dots' are supposed to be.
 
 = Logistic Regression =
