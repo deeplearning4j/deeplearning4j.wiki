@@ -20,10 +20,10 @@ It can be expressed in mathematical terms by:
 <math>\widehat{Y} =  \alpha +  X * \beta</math>
 
 Where:
-* <math>X^{\epsilon \mathbb{R}(m,n)}</math>
-* <math>\widehat{Y}^{\epsilon \mathbb{R}(m,o)}</math>
-* <math>\alpha^{\epsilon \mathbb{R}(m,o)}</math>
-* <math>\beta^{\epsilon \mathbb{R}(n,o)}</math>
+* <math>X^{\mathbb{R}(m,n)}</math>
+* <math>\widehat{Y}^{\mathbb{R}(m,o)}</math>
+* <math>\alpha^{\mathbb{R}(m,o)}</math>
+* <math>\beta^{\mathbb{R}(n,o)}</math>
 
 == Learning ==
 
