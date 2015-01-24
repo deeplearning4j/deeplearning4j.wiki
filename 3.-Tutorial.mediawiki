@@ -13,8 +13,11 @@ Most of the time, we will be having a number of elements common to any learning 
 ** ''supervised'' or 
 ** ''unsupervised'' learning objectives. 
 * '''Model''', or also understood as the overall algorithmic/mathematical ''approach'' that we code, which in turn will normally consist of:
-** ''structure''
-** ''learning algorithm'', that will modify some ''weights''
+** ''structure'' and
+** ''learning algorithm'', that will modify some ''weights''.
+*'''Learning''' will then be performed, either with:
+** A ''straight-forward'' equation (typically ML)
+** A ''step-by-step'' process through iteration among ''examples'' and repeating the process in ''epochs''.
 
 = Notation =
 
