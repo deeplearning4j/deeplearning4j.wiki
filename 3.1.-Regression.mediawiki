@@ -27,7 +27,7 @@ Where:
 
 The point now is to define how to modify <math>\alpha</math> and <math>\beta</math> to best describe <math>Y</math> and, more importantly, what our '''cost function''' will be. In our case, the cost function to minimize is:
 
-<math>\sigma = \sum_{i=1..m} |\widehat{Y_{i,:}}-Y_{i,:}|</math>
+<math>\sigma = \sum_{i=1..m} |\widehat{Y}_{i,:}-Y_{i,:}|</math>
 
 == Learning ==
 
