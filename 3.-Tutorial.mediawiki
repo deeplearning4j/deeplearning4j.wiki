@@ -49,7 +49,7 @@ We will differentiate the output data <math>Y</math> with the data provided by t
 
 = Outline =
 
-'''Machine Learning Algorightm'''
+'''Machine Learning Algorightms'''
 
 
 # [[3.1.-Regression|Regression]]
@@ -62,17 +62,12 @@ We will differentiate the output data <math>Y</math> with the data provided by t
 #* Principal Component Analysis (PCA)
 #* Independent Component Analysis (ICA)
 #* Slow Feature Analysis (SFA)
-
-'''More Complex Machine Learning'''
-
-
 # [[3.4.-Ensembling|Ensembling]]
 #* Boosting
 #* Bagging
 #* Random Forests
 
-''' Inspection Techniques'''
-
+''' Performance '''
 
 # [[3.5.-Evaluation-Metrics|Evaluation Metrics]]
 #* ROC Curve
