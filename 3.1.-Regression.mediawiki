@@ -15,7 +15,7 @@ We want to be able to predict future values we don't know the outcome of. Being 
 
 It can be expressed in mathematical terms by:
 
-<math>\widehat{Y} =  \alpha +  X</math> * \beta
+<math>\widehat{Y} =  \alpha +  X * \beta</math>
 
 Where:
 * <math>X^{\epsilon \mathbb{R}(m,n)}</math>
