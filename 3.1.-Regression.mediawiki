@@ -23,7 +23,7 @@ Where:
 * <math>X^{\epsilon \mathbb{R}(m,n)}</math>
 * <math>\widehat{Y}^{\epsilon \mathbb{R}(m,o)}</math>
 * <math>\alpha^{\epsilon \mathbb{R}(m,o)}</math>
-* <math>\beta^{\epsilon \mathbb{R}(o,m)}</math>
+* <math>\beta^{\epsilon \mathbb{R}(n,o)}</math>
 
 == Learning ==
 
