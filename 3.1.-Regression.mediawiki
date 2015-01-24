@@ -11,19 +11,19 @@ It is prudent to extract a random set of examples for ''testing'' purposes, to s
 
 == Objective ==
 
-We want to be able to predict future values we don't know the outcome of. Being such a simple model, we can also read the model itself and say if there is any correlation at all between input <math>X</math> and output <math>Y</math>.
+We want to be able to predict future values we don't know the outcome of. Being such a simple model, we can also read the model itself and say if there is any correlation at all between input <math>X</math> and output <math>Y</math>. We will build <math>o</math> ''regressors'', one for every desired output.
 
 == Model ==
 
 It can be expressed in mathematical terms by:
 
-<math>\widehat{Y} =  \alpha +  X * \beta</math>
+<math>\widehat{Y}_{:,o} =  \alpha +  X * \beta_o</math>
 
 Where:
 * <math>X^{\mathbb{R}(m,n)}</math>
-* <math>\widehat{Y}^{\mathbb{R}(m,o)}</math>
-* <math>\alpha^{\mathbb{R}(m,o)}</math>
-* <math>\beta^{\mathbb{R}(n,o)}</math>
+* <math>\widehat{Y}_{:,o}^{\mathbb{R}(m,1)}</math>
+* <math>\alpha^{\mathbb{R}(m,1)}</math>
+* <math>\beta_o^{\mathbb{R}(n,o)}</math>
 
 == Learning ==
 
