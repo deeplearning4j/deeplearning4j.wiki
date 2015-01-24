@@ -43,3 +43,5 @@ In a nutshell, we run the following operations:
 This is quite a bad predictor most of the time. It cuts the <math>X</math> hyperspace with a hyperplane, where all the 'dots' are supposed to be.
 
 = Logistic Regression =
+
+[[https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0CAcQjRw&url=http%3A%2F%2Fblog.olgabotvinnik.com%2Fblog%2F2012%2F09%2F07%2F2012-09-07-logistic-regression-tutorial%2F&ei=SQPDVLzaLo2xogTR7IDQDw&bvm=bv.84349003,d.cGU&psig=AFQjCNGkJv3ekRkdYPRjwggP52bIFp02eg&ust=1422152709095730]]
