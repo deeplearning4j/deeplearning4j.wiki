@@ -51,6 +51,7 @@ We will differentiate the output data <math>Y</math> with the data provided by t
 
 '''Machine Learning Algorightm'''
 
+
 # [[3.1.-Regression|Regression]]
 #* Linear Regression  
 #* Logistic Regression
@@ -64,12 +65,14 @@ We will differentiate the output data <math>Y</math> with the data provided by t
 
 '''More Complex Machine Learning'''
 
+
 # [[3.4.-Ensembling|Ensembling]]
 #* Boosting
 #* Bagging
 #* Random Forests
 
 ''' Inspection Techniques'''
+
 
 # [[3.5.-Evaluation-Metrics|Evaluation Metrics]]
 #* ROC Curve
