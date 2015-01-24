@@ -1,6 +1,6 @@
 = Linear Regression =
 
-[[File:http://upload.wikimedia.org/wikipedia/commons/3/3a/Linear_regression.svg|caption]]
+[[http://upload.wikimedia.org/wikipedia/commons/3/3a/Linear_regression.svg|caption]]
 
 == Data ==
 
