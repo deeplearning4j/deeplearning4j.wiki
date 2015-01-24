@@ -44,8 +44,8 @@ A common practice is to add extra columns to <math>X</math> by making non-linear
 
 == Further reading ==
 
-* [[http://en.wikipedia.org/wiki/Linear_regression|Linear Regression - Wikipedia]]
-* [[http://en.wikipedia.org/wiki/Ordinary_least_squares|Ordinary Least Squares - Wikipedia]]
+* [[http://en.wikipedia.org/wiki/Linear_regression Linear Regression - Wikipedia]]
+* [[http://en.wikipedia.org/wiki/Ordinary_least_squares Ordinary Least Squares - Wikipedia]]
 
 
 = Logistic Regression =
@@ -69,5 +69,5 @@ As the above image depicts, this model typically expects to predict variables th
 
 == Further reading ==
 
-* [[http://en.wikipedia.org/wiki/Logistic_regression|Logistic Regression - Wikipedia]]
-* [[http://en.wikipedia.org/wiki/Sigmoid_function|Sigmoid Function - Wikipedia]]
+* [[http://en.wikipedia.org/wiki/Logistic_regression Logistic Regression - Wikipedia]]
+* [[http://en.wikipedia.org/wiki/Sigmoid_function Sigmoid Function - Wikipedia]]
