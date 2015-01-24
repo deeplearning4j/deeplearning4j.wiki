@@ -69,5 +69,5 @@ As the above image depicts, this model typically expects to predict variables th
 
 == Further reading ==
 
-* [[http://en.wikipedia.org/wiki/Logistic_regression Logistic Regression - Wikipedia]
+* [http://en.wikipedia.org/wiki/Logistic_regression Logistic Regression - Wikipedia]
 * [http://en.wikipedia.org/wiki/Sigmoid_function Sigmoid Function - Wikipedia]
