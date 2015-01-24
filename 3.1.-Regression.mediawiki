@@ -26,7 +26,8 @@ Where:
 == Cost function ==
 
 The point now is to define how to modify <math>\alpha</math> and <math>\beta</math> to best describe <math>Y</math> and, more importantly, what our '''cost function''' will be. In our case, the cost function to minimize is:
-<math>\sigma = \frac{\sum_{i=1..m} |\widehat{Y_{i,:}}-Y_{i,:}|}{m}</math>
+
+<math>\sigma = \sum_{i=1..m} |\widehat{Y_{i,:}}-Y_{i,:}|</math>
 
 
 = Logistic Regression =
