@@ -40,6 +40,10 @@ Indexes start with 1.
 
 Expressions like <math>X_{:,a:b}</math> will select the sub-matrix delimited by columns <math>a</math> and <math>b</math>, both included.
 
+We will differentiate the output data <math>Y</math> with the data provided by the model <math>\widehat{Y}</math>.
+
+
+
 = Outline =
 
 '''Machine Learning'''
