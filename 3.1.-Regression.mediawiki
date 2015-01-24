@@ -56,7 +56,7 @@ As the above image depicts, this model typically expects to predict variables th
 
 == Model ==
 
-<math>\widehat{P} = f(X*\beta)=\frac{1}{1+e^{-X*\beta}} \Rightarrow ln(\frac{widehat{P}}{1-widehat{P}})=X*\beta</math>
+<math>\widehat{P} = f(X*\beta)=\frac{1}{1+e^{-X*\beta}} \Rightarrow ln(\frac{\widehat{P}}{1-\widehat{P}})=X*\beta</math>
 == Learning ==
 
 == Discussion ==
