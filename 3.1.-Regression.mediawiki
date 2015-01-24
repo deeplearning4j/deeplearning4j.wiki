@@ -29,5 +29,8 @@ The point now is to define how to modify <math>\alpha</math> and <math>\beta</ma
 
 <math>\sigma = \sum_{i=1..m} |\widehat{Y_{i,:}}-Y_{i,:}|</math>
 
+== Learning ==
+
+
 
 = Logistic Regression =
