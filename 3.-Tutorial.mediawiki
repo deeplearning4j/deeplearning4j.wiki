@@ -54,23 +54,22 @@ We will differentiate the output data <math>Y</math> with the data provided by t
 # [[3.1.-Regression|Regression]]
 #* Linear Regression (numerical output)
 #* Logistic Regression (probabilistic output)
+#* Perceptron '''to-do'''
 # [[3.2.-Classification|Classification]] (categorical output)
 #* Nearest Neighbor Classifier (NN)
 #* Support Vector Machine Classifier (SVM)
-# [[3.3.-Dimensionality-Reduction|Dimensionality Reduction]]
-#* Principal Component Analysis (PCA)
-#* Independent Component Analysis (ICA)
-#* Slow Feature Analysis (SFA)
-# [[3.4.-Neural Networks|Neural networks]]
-#* Neural Gas
-#* Self-Organizing Map (SOM)
-#* Perceptron
-# [[3.5.-Gradient Descent|Gradient Descent]]
-# [[3.6.-Genetic Algorithms|Genetic Algorithms]]
-# [[3.7.-Ensembling|Ensembling]]
+#* Self-Organizing Map (SOM) '''to-do'''
+# [[3.3.-Ensembling|Ensembling]]
 #* Boosting
 #* Bagging
 #* Random Forests
+# [[3.4.-Dimensionality-Reduction|Dimensionality Reduction]]
+#* Principal Component Analysis (PCA)
+#* Independent Component Analysis (ICA)
+#* Slow Feature Analysis (SFA)
+# [[3.5.-Convex-Solvers|Convex Solvers]]
+#* Gradient Descent
+#* Genetic Algorithms
 
 ''' Performance '''
 
