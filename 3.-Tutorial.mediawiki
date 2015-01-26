@@ -67,7 +67,8 @@ We will differentiate the output data <math>Y</math> with the data provided by t
 #* Self-Organizing Map (SOM)
 #* Perceptron
 # [[3.5.-Gradient Descent|Gradient Descent]]
-# [[3.6.-Ensembling|Ensembling]]
+# [[3.6.-Genetic Algorithms|Genetic Algorithms]]
+# [[3.7.-Ensembling|Ensembling]]
 #* Boosting
 #* Bagging
 #* Random Forests
