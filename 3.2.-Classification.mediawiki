@@ -43,7 +43,7 @@ The k-Nearest Neighbor classifier (k-NN), in turn, has the problem of not being 
 
 A '''SVM''' is a binary classifier. If we want to create a classifier with 'k' classes, we can simply create 'k' SVM classifiers that estimate whether an ''example'' belongs to class 'k' (1) or it doesn't (0). Then we can make a winner-takes-all voting.
 
-[http://upload.wikimedia.org/wikipedia/commons/b/b5/Svm_separating_hyperplanes_%28SVG%29.svg|caption]
+[[http://upload.wikimedia.org/wikipedia/commons/b/b5/Svm_separating_hyperplanes_%28SVG%29.svg|caption]]
 
 == Data ==
 
