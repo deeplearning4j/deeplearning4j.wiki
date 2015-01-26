@@ -1,7 +1,60 @@
 '''Ensembling'' algorithms are not ''classifiers'' but rather a smart way of using a bunch of ''classifiers'' that use other techniques. Ideally, we will feel the power of ''ensembling'' when choosing very very simple ''classifiers''.
 
 = Bagging or Bootstrap Aggregating =
+
+This is the simplest way of combining classifiers. It determines different ways to create 'q' different training sets that are used to train 'q' ''classifiers'' or ''regressors'', which are finally averaged. This particular technique generally improves the ''overfitting'' that the individual ''classifiers'' or ''regressors'' might have.
+
 [[http://images.scholarpedia.org/w/images/8/82/Combining_classifiers2.jpg|caption]]
+
+== Data ==
+
+It will depend on the individual ''classifiers'' or ''regressors'' we are averaging, and could contain a heterogeneous 'bag' of algorithms.
+
+== Objective ==
+
+We will sample the training set of 'm' examples and will create 'q' new and different training sets <math>\widetilde{X}</math>
+
+== Model and Learning ==
+
+The typical way to do it is to sample the given ''training set'' with replacement up to the same number 'm' of samples. For big ''training sets'', every of the 'q' subsets is estimated to contain around 63% of unique ''examples''.
+
+For ''regressors'' the different outputs can be directly averaged, whereas for ''classifiers'' it is common to take a majority vote.
+
+== Discussion ==
+
+It is quite simple to implement ''bagging'', but the complexity of the algorithm increases with 'q'.
+
+== Further reading ==
+
+* [http://en.wikipedia.org/wiki/Bootstrap_aggregating Bootstrap Aggregating - Wikipedia]
+* [http://www.scholarpedia.org/article/Ensemble_learning Ensemble Learning - Scholarpedia]
+
+= Boosting (AdaBoost) =
+
+'''Boosting''' methods are a family of ''ensembling aggregators'' that take weak (or very dumb) classifiers and make a quite robust one. There are a lot of them, but one of the most interesting is '''AdaBoost'''.
+
+[https://alliance.seas.upenn.edu/~cis520/wiki/uploads/Lectures/boosting_final.png|caption]
+
+== Data ==
+
+For ''classification'', input must be numeric and outputs categorical.
+
+== Objective ==
+
+The main concept of '''AdaBoost''' is to 
+
+== Model ==
+
+== Learning ==
+
+== Discussion ==
+
+== Further reading ==
+
+* [http://en.wikipedia.org/wiki/Boosting_(machine_learning) Boosting - Wikipedia]
+
+
+= Random Forests =
 
 == Data ==
 
@@ -15,12 +68,3 @@
 
 == Further reading ==
 
-* [http://en.wikipedia.org/wiki/Boosting_(machine_learning) Boosting - Wikipedia]
-* [http://en.wikipedia.org/wiki/Bootstrap_aggregating Bootstrap Aggregating - Wikipedia]
-* [http://www.scholarpedia.org/article/Ensemble_learning Ensemble Learning - Scholarpedia]
-
-= Boosting =
-
-
-
-= Random Forests =
