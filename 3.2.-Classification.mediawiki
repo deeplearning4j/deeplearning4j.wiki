@@ -36,8 +36,8 @@ The k-Nearest Neighbor classifier (k-NN), in turn, has the problem of not being 
 
 == Further reading ==
 
-[http://en.wikipedia.org/wiki/Nearest_neighbour_classifiers Nearest Neighbor Classifier - Wikipedia]
-[http://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm k-Nearest Neighbor Classifier - Wikipedia]
+* [http://en.wikipedia.org/wiki/Nearest_neighbour_classifiers Nearest Neighbor Classifier - Wikipedia]
+* [http://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm k-Nearest Neighbor Classifier - Wikipedia]
 
 = Support Vector Machine Classifier (SVM) =
 
