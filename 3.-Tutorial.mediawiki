@@ -74,7 +74,7 @@ We will differentiate the output data <math>Y</math> with the data provided by t
 
 ''' Performance '''
 
-# [[3.5.-Evaluation-Metrics|Evaluation Metrics]]
+# [[4.1.-Evaluation-Metrics|Evaluation Metrics]]
 #* ROC Curve
 #* F1 score
 #* Confusion Matrices
