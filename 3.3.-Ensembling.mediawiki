@@ -33,7 +33,7 @@ It is quite simple to implement ''bagging'', but the complexity of the algorithm
 
 '''Boosting''' methods are a family of ''ensembling aggregators'' that take weak (or very dumb) classifiers and make a quite robust one. There are a lot of them, but one of the most interesting is '''AdaBoost'''.
 
-[https://alliance.seas.upenn.edu/~cis520/wiki/uploads/Lectures/boosting_final.png|caption]
+[[https://alliance.seas.upenn.edu/~cis520/wiki/uploads/Lectures/boosting_final.png|caption]]
 
 == Data ==
 
