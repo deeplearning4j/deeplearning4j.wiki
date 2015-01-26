@@ -14,11 +14,11 @@ The input variables are scalars and the output space is categorical.
 
 In order to find the nearest ''example'' we want to minimize the distance between the new example <math>\overset{\cdot}{X}^{\mathbb{R}(1,n)}</math> and the <math>i^{th}</math> ''example'' <math>X_{i,n}</math>:
 
-<math>\epsilon = dist(\overset{\cdot}{X}-X_{i,n}) = |\overset{\cdot}{X}-X_{i,n}|</math>
+<math>\epsilon = dist(\overset{\cdot}{X}-X_{i,n}) = ||\overset{\cdot}{X}-X_{i,n}||</math>
 
 == Model ==
 
-We will have to search within the ''training'' set, so with a big database we will have to pay it smart so it does not take forever.
+We will have to search within the ''training'' set, so with a big database we will have to pay it smart so it does not take forever, which might be <math>O(m*n)</math>.
 
 
 
