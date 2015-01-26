@@ -24,9 +24,9 @@ We will have to search within the ''training'' set, so with a big database we wi
 
 There are methods to reduce the 'n' dimension of the examples. We call them [[3.3.-Dimensionality-Reduction|Dimensionality Reduction]] algorithms.
 
-There are also methods to reduce the 'm' dimension, which will consist on selecting a subsable set of ''examples'' or creating representative ''exaples'' artificially, which are supposed to be a good approximatation of the original 1-Nearest Neighbor classification.
+There are also methods to reduce the 'm' dimension, which will typically consist on selecting a subsable set of ''examples'' or creating representative ''exaples'' artificially, which are supposed to be a good approximatation of the original 1-Nearest Neighbor classification. The ''Support Vector Machines'' (explained below) tackle this problem by finding a constant-time classifier that successfully separates the classes.
 
-If, however, we don't want to sacrifice the number of examples, we can try with a ''Random Forest'' instead, which is an [[3.7.-Ensembling|Ensembling]] technique.
+If, however, we don't want to sacrifice the number of examples, we can try with a ''Random Forest'' instead, which is an [[3.7.-Ensembling|Ensembling]] technique that reduces its cost to <math>O(log(m)*n)</math> thanks to the tree data structure.
 
 == Discussion ==
 
@@ -51,12 +51,23 @@ The output is expected to bee <math>\epsilon {0,1}</math>.
 
 == Objective ==
 
-We want to 
+We want to be able to determine if a new ''example'' belongs to a class (1) or it doesn't (0).
 
 == Model ==
 
+This algorithm is a fine refinement of the above k-NN Classifier in the sense that it is designed to learn a linear classifier able to separate the two classes. The classifier thus runs in constant time instead of having to go through all the training dataset examples 'm', at the expense of a greater time needed to train the algorithm.
+
+In particular, a SVM Classifier will try to find a hyperplane that will successfully separate the two classes and will also have the greatest distance to each of the classes.
+
 == Learning ==
+
+
 
 == Discussion ==
 
+non-linear separation
+
 == Further reading ==
+
+* [http://en.wikipedia.org/wiki/Support_vector_machine Support Vector Machine - Wikipedia]
+* [http://en.wikipedia.org/wiki/Hyperplane_separation_theorem Hyperplane Separation Theorem - Wikipedia]
