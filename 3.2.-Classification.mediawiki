@@ -28,6 +28,8 @@ We will have to search within the ''training'' set, so with a big database we wi
 
 == Further reading ==
 
+[http://en.wikipedia.org/wiki/Nearest_neighbour_classifiers Nearest Neighbor Classifier - Wikipedia]
+
 = k-Nearest Neighbor Classifier (k-NN) =
 
 == Data ==
