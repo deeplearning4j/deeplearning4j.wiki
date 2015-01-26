@@ -1,6 +1,34 @@
-We want to '''classify''' an event or object when, given its characteristics, we want to know which categorical ''tag'' it belongs to. Most of the time, we are also happy to know the estimated probability of this ''event'' belonging to any of the tags, which gives us more information about the uncertainty of the classification. We will typically pick the most likely result (with higher probability) and set a boundary to say 'the model doesn't know'.
+We want to '''classify''' an ''event'' , ''example'' or ''object'' when, given its characteristics, we want to know which ''class'' it belongs to. Most of the time, we are also happy to know the estimated probability of this ''example'' belonging to all of the ''classes'', which gives us more information about the uncertainty of the classifier. We will typically pick the most likely result (with higher probability) and set a boundary to say 'the model doesn't know'.
 
-= Nearest Neighbor Classifier (k-NN) =
+These classifiers are commonly used in Deep Learning as the final step of an ''unsupervised'' learning algorithm, as to 'agree' on what is what, sort of 'agreeing' to speak the same language. This last step will thus be ''supervised''.
+
+= Nearest Neighbor Classifier (NN) =
+
+The general concept behind this method is to find within the training set which ''example'' is the closest given a distance metric (which is normally [http://en.wikipedia.org/wiki/Euclidean_distance Euclidean]), and return the ''class'' this particular ''example'' belongs to.
+
+== Data ==
+
+The input variables are scalars and the output space is categorical.
+
+== Objective ==
+
+In order to find the nearest ''example'' we want to minimize the distance between the new example <math>\overset{\cdot}{X}^{\mathbb{R}(1,n)}</math> and the <math>i^{th}</math> ''example'' <math>X_{i,n}</math>:
+
+<math>\epsilon = dist(\overset{\cdot}{X}-X_{i,n})</math> = |\overset{\cdot}{X}-X_{i,n}|
+
+== Model ==
+
+We will have to search within the ''training'' set, so with a big database we will have to pay it smart so it does not take forever.
+
+
+
+== Learning ==
+
+== Discussion ==
+
+== Further reading ==
+
+= k-Nearest Neighbor Classifier (k-NN) =
 
 == Data ==
 
