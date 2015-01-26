@@ -32,7 +32,7 @@ In order to take into account non-centered normal distributions (which is one of
 
 There is a number of different methods to learn the ''weights'' out there. The simplest one is the '''Least Squares''' method (LS). It minimizes the following ''error function'', which is the same as minimizing the ''average of the squared prediction error'' for every different ''regressor'' <math>o</math>:
 
-<math>\sigma_o = \sum_{i=1}^m (\widehat{Y}_{i,o}-Y_{i,o})^2</math>
+<math>\epsilon = \sum_{i=1}^m (\widehat{Y}_{i,o}-Y_{i,o})^2</math>
 
 In a nutshell, the '''straight-forward''' learning equation is:
 
