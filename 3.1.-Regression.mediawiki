@@ -78,7 +78,11 @@ Where:
 
 == Learning ==
 
-The beauty of the above mathematical transformation is that the model is the exact same as the linear model once we apply the non-linearity <math>\widetilde{P}=ln(\frac{P}{1-P})</math> to the output <math>P</math>. Therefore, the learning will be performed as the linear model:
+The beauty of the above mathematical transformation is that the model is the exact same as the linear model once we apply the non-linearity:
+
+<math>\widetilde{P}=ln(\frac{P}{1-P})</math>
+
+Therefore, the learning will be performed as the linear model:
 
 <math>\beta = (X^TX)^{-1}X^T\widetilde{P}</math>
 
