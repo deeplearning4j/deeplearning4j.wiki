@@ -6,6 +6,8 @@ These classifiers are commonly used in Deep Learning as the final step of an ''u
 
 The general concept behind this method is to find within the training set which ''example'' is the closest given a distance metric (which is normally [http://en.wikipedia.org/wiki/Euclidean_distance Euclidean]), and return the ''class'' this particular ''example'' belongs to.
 
+[[http://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm#mediaviewer/File:Map1NNReducedDataSet.png|caption]]
+
 == Data ==
 
 The input variables are scalars and the output space is categorical.
@@ -18,7 +20,7 @@ In order to find the nearest ''example'' we want to minimize the distance betwee
 
 == Model ==
 
-We will have to search within the ''training'' set, so with a big database we will have to pay it smart so it does not take forever, which might be <math>O(m*n)</math>.
+We will have to search within the ''training'' set, so with a big database we will have to pay it smart so it does not take forever, which might be <math>O(m*n)</math> for an exhaustive case.
 
 
 
