@@ -1,0 +1,4 @@
+ROC Curve
+F1 score
+Confusion Matrices
+Prescision/Recall Tradeoffs
