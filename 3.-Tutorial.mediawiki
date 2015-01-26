@@ -6,7 +6,7 @@ We differentiate them from '''Deep Learning''' (DL) algorithms by our ability to
 
 Most of the time, we will be having a number of elements common to any learning problem:
 
-* '''Data''', which the model will be using for ''learning'' from, and we can also use for ''testing'' the accuracy of the model. It can be:
+* '''Data''', which the model will be using to ''learn'' from, and can also used for ''testing'' the performance of the model. Data can be:
 ** ''structured'' (mostly ML) or
 ** ''unstructured'' (typically indicates DL) data.
 * '''Objective''', which is the outcome we expect to get from the model, like ''segmentation'', ''prediction'', etc. It is tightly related with the ''cost function'' that we want to optimize. We can differentiate between:
