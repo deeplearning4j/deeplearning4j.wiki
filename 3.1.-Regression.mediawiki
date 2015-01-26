@@ -67,7 +67,7 @@ Again, like the linear model, we want to predict the outcome of the observed phe
 
 == Model ==
 
-When we consider the output <math>Y</math> being a probability <math>P</math>, and add a non-linear function <math>f(·)</math>, we end up with:
+When we consider the output <math>Y</math> being a probability <math>P</math>, and add a non-linear function <math>f(\cdot)</math>, we end up with:
 
 <math>\widehat{P} = f(X*\beta)=\frac{1}{1+e^{-X*\beta}} \Rightarrow ln(\frac{\widehat{P}}{1-\widehat{P}})=X*\beta</math>
 
