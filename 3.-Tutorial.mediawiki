@@ -62,7 +62,12 @@ We will differentiate the output data <math>Y</math> with the data provided by t
 #* Principal Component Analysis (PCA)
 #* Independent Component Analysis (ICA)
 #* Slow Feature Analysis (SFA)
-# [[3.4.-Ensembling|Ensembling]]
+# [[3.4.-Neural Networks|Neural networks]]
+#* Neural Gas
+#* Self-Organizing Map (SOM)
+#* Perceptron
+# [[3.5.-Gradient Descent|Gradient Descent]]
+# [[3.6.-Ensembling|Ensembling]]
 #* Boosting
 #* Bagging
 #* Random Forests
