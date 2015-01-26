@@ -55,8 +55,9 @@ We will differentiate the output data <math>Y</math> with the data provided by t
 #* Linear Regression (numerical output)
 #* Logistic Regression (probabilistic output)
 # [[3.2.-Classification|Classification]] (categorical output)
-#* Nearest Neighbor (k-NN)
-#* Support Vector Machines (SVM)
+#* Nearest Neighbor Classifier (NN)
+#* k-Nearest Neighbor Classifier (k-NN)
+#* Support Vector Machine Classifier (SVM)
 # [[3.3.-Dimensionality-Reduction|Dimensionality Reduction]]
 #* Principal Component Analysis (PCA)
 #* Independent Component Analysis (ICA)
