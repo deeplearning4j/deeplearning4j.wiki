@@ -18,33 +18,26 @@ In order to find the nearest ''example'' we want to minimize the distance betwee
 
 <math>\epsilon = dist(\overset{\cdot}{X}-X_{i,n}) = ||\overset{\cdot}{X}-X_{i,n}||</math>
 
-== Model ==
+== Model and Learning ==
 
-We will have to search within the ''training'' set, so with a big database we will have to pay it smart so it does not take forever, which might be <math>O(m*n)</math> for an exhaustive case.
+We will have to search within the ''training'' set, so with a big database we will have to play it smart so it does not take forever, which might be <math>O(m*n)</math> for an exhaustive case.
 
+There are methods to reduce the 'n' dimension of the examples. We call them [[3.3.-Dimensionality-Reduction|Dimensionality Reduction]] algorithms.
 
+There are also methods to reduce the 'm' dimension, which will consist on selecting a subsable set of ''examples'' or creating representative ''exaples'' artificially, which are supposed to be a good approximatation of the original 1-Nearest Neighbor classification.
 
-== Learning ==
+If, however, we don't want to sacrifice the number of examples, we can try with a ''Random Forest'' instead, which is an [[3.7.-Ensembling|Ensembling]] technique.
 
 == Discussion ==
+
+The 1-Nearest Neighbor Classifier Classifier (1-NN or simply NN Classifier) is not very robust to noise, which can be seen as outlayers. In order to have a classifier that generalizes a bit more, we can take not 1 but 'k' nearest neighbors to perform our decision, thus ignoring misplaced ''examples''.
+
+The k-Nearest Neighbor classifier (k-NN), in turn, has the problem of not being robust to [http://en.wikipedia.org/wiki/Skewness skewed] distributed classes. When facing this problem, it is common to assign weights to every 'k' neighbor. These weights can be pre-assigned or dependent on the actual distance.
 
 == Further reading ==
 
 [http://en.wikipedia.org/wiki/Nearest_neighbour_classifiers Nearest Neighbor Classifier - Wikipedia]
-
-= k-Nearest Neighbor Classifier (k-NN) =
-
-== Data ==
-
-== Objective ==
-
-== Model ==
-
-== Learning ==
-
-== Discussion ==
-
-== Further reading ==
+[http://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm k-Nearest Neighbor Classifier - Wikipedia]
 
 = Support Vector Machine Classifier (SVM) =
 
