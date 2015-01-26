@@ -16,7 +16,7 @@ The input variables are scalars and the output space is categorical.
 
 In order to find the nearest ''example'' we want to minimize the distance between the new example <math>\overset{\cdot}{X}^{\mathbb{R}(1,n)}</math> and the <math>i^{th}</math> ''example'' <math>X_{i,n}</math>:
 
-<math>\epsilon = dist(\overset{\cdot}{X}-X_{i,n}) = ||\overset{\cdot}{X}-X_{i,n}|| = \overset{\cdot}{X}*X_{i,n}^T</math>
+<math>\epsilon = dist(\overset{\cdot}{X}-X_{i,:}) = ||\overset{\cdot}{X}-X_{i,:}|| = \overset{\cdot}{X}*X_{i,:}^T</math>
 
 == Model and Learning ==
 
@@ -47,17 +47,19 @@ A '''SVM''' is a binary classifier. If we want to create a classifier with 'k' c
 
 == Data ==
 
-The output is expected to bee <math>\epsilon {0,1}</math>.
+The output <math>Y</math> is expected to bee <math>\epsilon {-1,1}</math>, so its dimension 'o' = 1. We will refer to every <math>i^{th}</math> example of it by <math>Y_i</math>. Also, we will refer to the <math>i^{th}</math> example of <math>X</math> by <math>X_i</math>, which will be <math>X_i</math> a row vector of dimension 'n'.
 
 == Objective ==
 
-We want to be able to determine if a new ''example'' belongs to a class (1) or it doesn't (0).
+We want to be able to determine if a new ''example'' belongs to a class (1) or it doesn't (0). 
 
 == Model ==
 
 This algorithm is a fine refinement of the above k-NN Classifier in the sense that it is designed to learn a linear classifier able to separate the two classes. The classifier thus runs in constant time instead of having to go through all the training dataset examples 'm', at the expense of a greater time needed to train the algorithm.
 
-In particular, a SVM Classifier will try to find a hyperplane that will successfully separate the two classes and will also have the greatest distance to each of the classes.
+In particular, a SVM Classifier will try to find a hyperplane that will successfully separate the two classes and will also have the greatest distance to each of the classes. In the example above, the green hyperplane H1 does not correctly separate the two classes, the blue hyperplane H2 separates them well but its distance to the classes is very small (does not generalize well), and the red hyperplane H3 is the optimal linear classifier because it maximizes the distance with the two classes.
+
+Given a hyperplane, determining if an ''example'' falls to one or the other side can be performed with a simple dot product.
 
 == Learning ==
 
