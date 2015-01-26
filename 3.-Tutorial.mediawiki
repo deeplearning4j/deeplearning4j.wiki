@@ -9,15 +9,15 @@ Most of the time, we will be having a number of elements common to any learning 
 * '''Data''', which the model will be using to ''learn'' from, and can also used for ''testing'' the performance of the model. Data can be:
 ** ''structured'' (mostly ML) or
 ** ''unstructured'' (typically indicates DL) data.
-* '''Objective''', which is the outcome we expect to get from the model, like ''segmentation'', ''prediction'', etc. It is tightly related with the ''cost function'' that we want to optimize. We can differentiate between:
+* '''Objective''', which is the outcome we expect to get from the model, like ''segmentation'', ''prediction'', etc. It is tightly related with the ''cost function'' or ''error function'' that we want to optimize. We can differentiate between:
 ** ''supervised'' or 
 ** ''unsupervised'' learning objectives. 
 * '''Model''', or also understood as the overall algorithmic/mathematical ''approach'' that we code, which in turn will normally consist of:
 ** ''structure'' and
 ** ''learning algorithm'', that will modify some ''weights''.
-*'''Learning''' will then be performed, either with:
-** A ''straight-forward'' equation (typically ML)
-** A ''step-by-step'' process through iteration among ''examples'' and repeating the process in ''epochs''.
+*'''Learning''' will then be performed, either with a:
+** ''straight-forward'' equation (typically ML), or a
+** ''step-by-step'' process through iteration among ''examples'' and repeating the process in ''epochs''.
 
 = Notation =
 
@@ -50,7 +50,6 @@ We will differentiate the output data <math>Y</math> with the data provided by t
 = Outline =
 
 '''Machine Learning Algorightms'''
-
 
 # [[3.1.-Regression|Regression]]
 #* Linear Regression  
