@@ -41,17 +41,17 @@ The k-Nearest Neighbor classifier (k-NN), in turn, has the problem of not being 
 
 = Support Vector Machine Classifier (SVM) =
 
-A '''SVM''' is a binary classifier. If we want to create a classifier with 'k' classes, we can simply create 'k' SVM classifiers that estimate whether an ''example'' belongs to class 'k' (1) or it doesn't (0). Then we can make a winner-takes-all voting.
+A '''SVM''' is a binary classifier. If we want to create a classifier with 'k' classes, we can simply create 'k' SVM classifiers that estimate whether an ''example'' belongs to class 'k' (1) or it doesn't (-1). Then we can make a winner-takes-all voting.
 
 [[http://upload.wikimedia.org/wikipedia/commons/b/b5/Svm_separating_hyperplanes_%28SVG%29.svg|caption]]
 
 == Data ==
 
-The output <math>Y</math> is expected to bee <math>\epsilon {-1,1}</math>, so its dimension 'o' = 1. We will refer to every <math>i^{th}</math> example of it by <math>Y_i</math>. Also, we will refer to the <math>i^{th}</math> example of <math>X</math> by <math>X_i</math>, which will be <math>X_i</math> a row vector of dimension 'n'.
+The output <math>Y</math> is expected to be <math>\epsilon {{-1,1}}</math>, so its dimension 'o' = 1. We will refer to every <math>i^{th}</math> example of it by <math>Y_i</math>. Also, we will refer to the <math>i^{th}</math> example of <math>X</math> by <math>X_i</math>, which will be <math>X_i</math> a row vector of dimension 'n'.
 
 == Objective ==
 
-We want to be able to determine if a new ''example'' belongs to a class (1) or it doesn't (0). 
+We want to be able to determine if a new ''example'' belongs to a class (1) or it doesn't (-1). 
 
 Let's define our hyperplane by every <math>\overset{\star }{X}^{\mathbb{R}(1,n)}</math> that satisfies:
 
@@ -64,7 +64,7 @@ Then we can also define the boundary limit of 'the margin' area by the twin para
 <math>\overset{\star }{X} * \beta - \alpha >= 1</math>
 <math>\overset{\star }{X} * \beta - \alpha <= -1</math>
 
-Our objective will be to maximize its distance <math>(\frac{2}{||\beta||})</math> by minimizing <math>||\beta||</math> as much as possible while at the same time keeping all the examples out of this region. The ''examples'' or <math>X_i</math> ''vectors'' that will be touching these hyperplanes are called ''Support Vectors''.
+Our objective will be to maximize its distance <math>(\frac{2}{||\beta||})</math> by minimizing <math>||\beta||</math> as much as possible while at the same time keeping all the examples out of this region. The ''examples'' <math>X_i</math> or ''vectors'' that will be touching these hyperplanes are called ''Support Vectors'', which will be the ones responsible to determine the optimal boundary.
 
 == Model ==
 
@@ -76,11 +76,13 @@ Given a hyperplane, determining if an ''example'' falls to one or the other side
 
 == Learning ==
 
-
+The exact formulation of the optimization procedure goes beyond the objective of this tutorial. Check this [http://research.microsoft.com/pubs/67119/svmtutorial.pdf paper] for a detailed explanation.
 
 == Discussion ==
 
-non-linear separation
+Being the separator a hyperplane, it can be the case that the data is non-separable, which could  be caused by a mislabeled ''example''. In this case it is common to use the [http://en.wikipedia.org/wiki/Kernel_method kernel trick] to add non-linearities. One would normally try the most general-purpose non-linearities and pick the most performant classifier.
+
+Taking advantage of the fact that the algorithm does not converge if there are ''outliers'', it can precisely be used to detect the presence of ''outliers''.
 
 == Further reading ==
 
