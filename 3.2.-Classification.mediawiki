@@ -6,7 +6,7 @@ These classifiers are commonly used in Deep Learning as the final step of an ''u
 
 The general concept behind this method is to find within the training set which ''example'' is the closest given a distance metric (which is normally [http://en.wikipedia.org/wiki/Euclidean_distance Euclidean]), and return the ''class'' this particular ''example'' belongs to.
 
-[[http://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm#mediaviewer/File:Map1NNReducedDataSet.png|caption]]
+[[http://upload.wikimedia.org/wikipedia/commons/e/e9/Map1NNReducedDataSet.png|caption]]
 
 == Data ==
 
