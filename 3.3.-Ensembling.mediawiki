@@ -41,7 +41,9 @@ For ''classification'', input must be numeric and outputs categorical.
 
 == Objective ==
 
-The main concept of '''AdaBoost''' is to choose a few dumb classifiers from a family <math>h_i(\dot)</math>, and create a weighted average voting <math>\widehat{Y}=\beta \sum_i h_i(\overset{\star}{X}) </math>
+The main concept of '''AdaBoost''' is to choose a few dumb classifiers from a family <math>h_i(\cdot)</math>, and create a weighted average voting:
+
+<math>\widehat{Y}=\beta \sum_i h_i(\overset{\star}{X}) </math>
 
 == Model ==
 
