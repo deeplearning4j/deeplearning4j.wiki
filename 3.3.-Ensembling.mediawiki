@@ -67,7 +67,7 @@ Let's define the weights assigned to every training example <math>i=1..m</math>:
 
 Given the current weighting of the examples <math>\omega_i \cdot Xi</math>, we compute the error <math>\epsilon</math> of each weak classifier <math>h_t(\cdot)</math> as:
 
-<math>\epsilon_j = \underset{\sum}{i} h_j(\omega_i \cdot Xi)</math>
+<math>\epsilon_j = \underset{i}{\sum} h_j(\omega_i \cdot Xi)</math>
 
 == Discussion ==
 
@@ -89,4 +89,3 @@ Given the current weighting of the examples <math>\omega_i \cdot Xi</math>, we c
 == Discussion ==
 
 == Further reading ==
-
