@@ -74,7 +74,7 @@ This error function will be <math>\omega_i \cdot e</math> for those misclassifie
 
 At time 't', we will pick the classifier 'j' that leads to less error and will name it <math>h_t(\cdot)</math>.
 
-'''2. Adding it to the ensemble'''
+'''2. Adding weak classifier 't' to the ensemble'''
 
 We have previously defined the ''ensemble'' raw output (without the final <math>sign(\cdot)</math> function), so now we just have to add the next dummy classifier <math>h_t(\cdot)</math> by:
 
@@ -82,7 +82,13 @@ We have previously defined the ''ensemble'' raw output (without the final <math>
 
 A good choice of <math>\beta_t</math> being:
 
-<math>\beta_t =\frac{1}{2} \cdot log(\frac{1-\epsilon_t}{\epsilon_t}) </math>
+<math>\beta_t =\frac{1}{2} \cdot log(\frac{1-\epsilon_t}{\epsilon_t})</math>
+
+'''3. Updating the importance of examples'''
+
+<math>\omega_{i,t+1}=\omega_{i,t}\cdot e^{Y_i \cdot H_t(Xi)}</math>
+
+<math>t = t+1</math>
 
 == Discussion ==
 
