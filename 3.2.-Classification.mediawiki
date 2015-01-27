@@ -61,8 +61,8 @@ Being <math>\beta^{\mathbb{R}(n,1)}</math> and <math>\alpha^{\mathbb{R}}</math>.
 
 Then we can also define the boundary limit of 'the margin' area by the twin parallel hyperplanes:
 
-<math>\overset{\star }{X} \cdot \beta - \alpha \geq 1</math>
-<math>\overset{\star }{X} \cdot \beta - \alpha \leq -1</math>
+* <math>\overset{\star }{X} \cdot \beta - \alpha \geq 1</math>
+* <math>\overset{\star }{X} \cdot \beta - \alpha \leq -1</math>
 
 Our objective will be to maximize its distance <math>(\frac{2}{||\beta||})</math> by minimizing <math>||\beta||</math> as much as possible while at the same time keeping all the examples out of this region. The ''examples'' <math>X_i</math> or ''vectors'' that will be touching these hyperplanes are called ''Support Vectors'', which will be the ones responsible to determine the optimal boundary.
 
