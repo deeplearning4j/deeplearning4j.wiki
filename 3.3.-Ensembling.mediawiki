@@ -47,7 +47,7 @@ The main concept of '''AdaBoost''' is to choose a few dumb classifiers from a fa
 
 The final linear combination of ''weak classifiers'' will look like this:
 
-<math>\widehat{Y}= sign(\underset{t}{\sum }\beta_t \cdot h_t(\overset{\star}{X})) </math>
+<math>\widehat{Y}= sign(\underset{t}{\sum }\beta_t \cdot h_t(X_t)) </math>
 
 The trick will be to choose which <math>h_i(\cdot)</math> dummy classifiers to pick (and in which order) and how to come up with the optimal weights <math>\beta_t</math> to combine them.
 
