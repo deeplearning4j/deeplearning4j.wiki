@@ -65,7 +65,9 @@ Let's define the weights assigned to every training example <math>i=1..m</math>:
 
 '''1. Choosing a new weak classifier'''
 
-For every ''training'' example, we compute the error of each weak classifier <math>h_t(\cdot)</math> and 
+Given the current weighting of the examples <math>\omega_i \cdot Xi</math>, we compute the error <math>\epsilon</math> of each weak classifier <math>h_t(\cdot)</math> as:
+
+<math>\epsilon_j = \underset{\sum}{i} h_j(\omega_i \cdot Xi)</math>
 
 == Discussion ==
 
