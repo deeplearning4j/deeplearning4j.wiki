@@ -62,6 +62,7 @@ AdaBoost "iteratively adds classifiers, each time reweighting the dataset to foc
 Let's define the weights assigned to every training example <math>i=1..m</math>:
 
 <math>\omega_i=\frac{1}{m}</math>
+
 <math>t = 0</math>
 
 '''1. Choosing a new weak classifier'''
