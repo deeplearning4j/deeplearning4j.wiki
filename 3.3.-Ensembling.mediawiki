@@ -47,7 +47,7 @@ The main concept of '''AdaBoost''' is to choose a few dumb classifiers from a fa
 
 The final linear combination of ''weak classifiers'' will look like this:
 
-<math>\widehat{Y}= sign(\underset{t}{\sum }\beta_t \cdot h_t(X_t)) </math>
+<math>\widehat{Y_i} = sign(H_T(X_i)) = sign(\underset{t<T}{\sum }\beta_t \cdot h_t(X_i)) </math>
 
 The trick will be to choose which <math>h_j(\cdot)</math> dummy classifiers to pick (and in which order) and how to come up with the optimal weights <math>\beta_t</math> to combine them.
 
@@ -67,7 +67,17 @@ Let's define the weights assigned to every training example <math>i=1..m</math>:
 
 Given the current weighting of the examples <math>\omega_i</math>, we compute the error <math>\epsilon_j</math> of each remaining weak classifier <math>h_t(\cdot)</math> as:
 
-<math>\epsilon_j =  \cdot \underset{i}{\sum} \omega_i e^{-Y_i \cdot h_j(Xi)}</math>
+<math>\epsilon_j =  \underset{i}{\sum} \omega_i \cdot e^{-Y_i \cdot h_j(Xi)}</math>
+
+This error function will be <math>\omega_i \cdot e</math> for those misclassified examples and <math>\omega_i \cdot \frac{1}{e}</math> for the rest, all in a weighted average with <math>\omega_i</math>.
+
+We will pick the classifier 'j' that leads to less error and will name it <math>h_t(\cdot)</math>.
+
+'''2. Adding it to the ensemble'''
+
+We have previously defined the ''ensemble'' raw output (without the final <math>sign(\cdot)</math> function) as:
+
+<math>H_T(X_i) = \underset{t<T}{\sum }\beta_t \cdot h_t(X_i)</math>
 
 == Discussion ==
 
