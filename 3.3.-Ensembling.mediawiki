@@ -31,7 +31,7 @@ It is quite simple to implement ''bagging'', but the complexity of the algorithm
 
 = Boosting (AdaBoost) =
 
-'''Boosting''' methods are a family of ''ensembling aggregators'' that take weak (or very dumb) classifiers and make a quite robust one. There are a lot of them, but one of the most interesting is '''AdaBoost'''.
+'''Boosting''' methods are a family of ''ensembling aggregators'' that take weak (or very dumb) classifiers and make a quite robust one. There are a lot of them, but one of the first ones to appear was '''AdaBoost'''.
 
 [[https://alliance.seas.upenn.edu/~cis520/wiki/uploads/Lectures/boosting_final.png|caption]]
 
@@ -57,7 +57,7 @@ Note: we will be using subindex 'i' to refer to ''training examples'' <math>X_i<
 
 AdaBoost "iteratively adds classifiers, each time reweighting the dataset to focus the next classifier on where the current set makes errors" ([https://alliance.seas.upenn.edu/~cis520/wiki/index.php?n=lectures.boosting UPenn]). The iteration will stop when we start overfitting ([http://en.wikipedia.org/wiki/Cross-validation_%28statistics%29 cross-validation]).
 
-'''Initialization'''
+'''0. Initialization'''
 
 Let's define the weights assigned to every training example <math>i=1..m</math>:
 
@@ -104,15 +104,47 @@ A good choice of <math>\beta_t</math> being:
 
 = Random Forests =
 
+Like ''Boosting'', '''Random Forests''' also bring together very dummy classifiers <math>h_j(\cdot)</math> and create a hyper-classifier that not only is simple to understand but also fast to run.
+
 [[https://i.imgur.com/JgEW3dl.png|caption]]
 
 == Data ==
 
+We are dealing with categorical segmentation, and there is no specific restriction in the way the ''classes'' are expressed or the number of classes per output 'o'.
+
 == Objective ==
 
-== Model ==
+We want to create a binary decision tree (not necessarily balanced) that we will traverse in a depth-first path until we find a leaf. The leafs will tell us what class the system assigns to a new example <math>\overset{\star }{X}</math>.
 
-== Learning ==
+In general, we want to be able to classify the training set correctly, and we expect the system to have some (normally little though) generalization ability.
+
+== Model and Learning ==
+
+The creation of the tree is an iterative process. Every step, a specific weak classifier is chosen from the available fauna, linked to the node, and then the process is repeated for its child. The particularity of these weak classifiers is that they chop the input hyperspace in two regions, and every node's child is assigned to deal with only its assigned subregion, therefore only having visibility of the training examples within that subregion.
+
+As the [https://www.youtube.com/watch?v=3kYujfDgmNk example] in the image above tries to depict, every classifier divides the space in two regions by asking if one particular dimension of the input vector <math>\overset{\star }{X}_j</math> satisfies an inequality. Other kinds of decision-making questions could be asked while dealing with categorical segmentations.
+
+'''0. Initialization'''
+
+Let's define:
+
+<math>h_j(\cdot)</math> as the family of dummy classifiers (which can be updated every iteration)
+
+<math>S_t</math> as the subspace of <math>X_i</math> assigned to each node
+
+So we will initialize <math>S_0 = \mathbb{R}^n</math>
+
+'''1. Creating histograms'''
+
+As the example in the image above tries to depict, every classifier sets 
+
+For every weak classifier <math>h_j(\cdot)</math>, we create two histograms reflecting how many examples of every class , for all 'j', <math>S_t</math>
+
+'''2. Choosing the best weak classifier'''
+
+Given the 
+
+'''3. Splitting the space in two'''
 
 == Discussion ==
 
