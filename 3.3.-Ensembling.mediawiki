@@ -41,7 +41,7 @@ For ''classification'', input must be numeric and outputs categorical.
 
 == Objective ==
 
-The main concept of '''AdaBoost''' is to 
+The main concept of '''AdaBoost''' is to choose a few dumb classifiers from a family <math>h_i(\dot)</math>, and create a weighted average voting <math>\widehat{Y}=\beta \sum_i h_i(\overset{\star}{X}) </math>
 
 == Model ==
 
@@ -52,7 +52,7 @@ The main concept of '''AdaBoost''' is to
 == Further reading ==
 
 * [http://en.wikipedia.org/wiki/Boosting_(machine_learning) Boosting - Wikipedia]
-
+* [http://en.wikipedia.org/wiki/AdaBoost Adaboost - Wikipedia]
 
 = Random Forests =
 
