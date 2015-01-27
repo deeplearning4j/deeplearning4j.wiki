@@ -62,6 +62,7 @@ AdaBoost "iteratively adds classifiers, each time reweighting the dataset to foc
 Let's define the weights assigned to every training example <math>i=1..m</math>:
 
 <math>\omega_i=\frac{1}{m}</math>
+<math>t = 0</math>
 
 '''1. Choosing a new weak classifier'''
 
@@ -71,13 +72,17 @@ Given the current weighting of the examples <math>\omega_i</math>, we compute th
 
 This error function will be <math>\omega_i \cdot e</math> for those misclassified examples and <math>\omega_i \cdot \frac{1}{e}</math> for the rest, all in a weighted average with <math>\omega_i</math>.
 
-We will pick the classifier 'j' that leads to less error and will name it <math>h_t(\cdot)</math>.
+At time 't', we will pick the classifier 'j' that leads to less error and will name it <math>h_t(\cdot)</math>.
 
 '''2. Adding it to the ensemble'''
 
-We have previously defined the ''ensemble'' raw output (without the final <math>sign(\cdot)</math> function) as:
+We have previously defined the ''ensemble'' raw output (without the final <math>sign(\cdot)</math> function), so now we just have to add the next dummy classifier <math>h_t(\cdot)</math> by:
 
-<math>H_T(X_i) = \underset{t<T}{\sum }\beta_t \cdot h_t(X_i)</math>
+<math>H_t(X_i) = H_{t-1}(X_i) + \beta_t \cdot h_t(X_i)</math>
+
+A good choice of <math>\beta_t</math> being:
+
+<math>\beta_t =\frac{1}{2} \cdot log(\frac{1-\epsilon_t}{\epsilon_t}) </math>
 
 == Discussion ==
 
