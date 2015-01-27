@@ -132,20 +132,28 @@ Let's define:
 
 <math>S_t</math> as the subspace of <math>X_i</math> assigned to each node
 
-So we will initialize <math>S_0 = \mathbb{R}^n</math>
+We will initialize <math>S_0 = \mathbb{R}^n</math>
 
 '''1. Creating histograms'''
 
-As the example in the image above tries to depict, every classifier sets 
-
-For every weak classifier <math>h_j(\cdot)</math>, we create two histograms reflecting how many examples of every class , for all 'j', <math>S_t</math>
+For every weak classifier <math>h_j(\cdot)</math>, we create two histograms reflecting how many examples of every class exists in each of the subspaces.
 
 '''2. Choosing the best weak classifier'''
 
-Given the 
+We then calculate how much information each classifier provides by using the [http://en.wikipedia.org/wiki/Information_theory Information Theory] on both histograms, and combining its result. We ideally want to make a weighted average so that the tree grows wide by using, for example, the proportion of training examples. We will then take the most performant dummy classifier <math>h_t(\cdot)</math>.
 
 '''3. Splitting the space in two'''
 
+And finally, the child nodes are called recursively by limiting their histogram visibility to one of the subspaces. From the programming perspective it is useful to create two new data sets containing the examples on each subspace. 
+
+When the decision tree is learned, a new example is expected to be classified in <math>O(log(m))</math> time.
+
 == Discussion ==
 
+Decision trees are fast to traverse, but since no attention is put in the boundary between two classes, its generalization ability is somewhat limited. Moreover, all boundaries are not only linear but parallel to the axis, which can be further limiting.
+
 == Further reading ==
+
+[http://en.wikipedia.org/wiki/Shannon%E2%80%93Hartley_theorem Shannon-Hartley Theorem - Wikipedia]
+[http://en.wikipedia.org/wiki/Entropy_%28information_theory%29 Entropy - Wikipedia]
+[http://en.wikipedia.org/wiki/Random_forest Random Forest - Wikipedia]
