@@ -26,7 +26,7 @@ There are methods to reduce the 'n' dimension of the examples. We call them [[3.
 
 There are also methods to reduce the 'm' dimension, which will typically consist on selecting a subsable set of ''examples'' or creating representative ''exaples'' artificially, which are supposed to be a good approximatation of the original 1-Nearest Neighbor classification. The ''Support Vector Machines'' (explained below) tackle this problem by finding a constant-time classifier that successfully separates the classes.
 
-If, however, we don't want to sacrifice the number of examples, we can try with a ''Random Forest'' instead, which is an [[3.7.-Ensembling|Ensembling]] technique that reduces its cost to <math>O(log(m)*n)</math> thanks to the tree data structure.
+If, however, we don't want to sacrifice the number of examples, we can use a tree data structure like a [http://en.wikipedia.org/wiki/Ball_tree Ball Tree], which will reduce the Nearest-Neighbor search cost to <math>O(log(m)*n)</math>.
 
 == Discussion ==
 
