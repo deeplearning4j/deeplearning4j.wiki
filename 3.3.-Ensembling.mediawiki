@@ -77,7 +77,11 @@ At time 't', we will pick the classifier 'j' that leads to less error and will n
 
 '''2. Adding weak classifier 't' to the ensemble'''
 
-We have previously defined the ''ensemble'' raw output (without the final <math>sign(\cdot)</math> function), so now we just have to add the next dummy classifier <math>h_t(\cdot)</math> by:
+We have previously defined the ''ensemble'' raw output (without the final <math>sign(\cdot)</math> function), which gives us:
+
+<math>H_T(X_i) = \underset{t<T}{\sum }\beta_t \cdot h_t(X_i)</math>
+
+Now we just have to add the next dummy classifier <math>h_t(\cdot)</math> by:
 
 <math>H_t(X_i) = H_{t-1}(X_i) + \beta_t \cdot h_t(X_i)</math>
 
