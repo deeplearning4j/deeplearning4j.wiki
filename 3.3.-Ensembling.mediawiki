@@ -55,8 +55,17 @@ The trick will be to choose which <math>h_i(\cdot)</math> dummy classifiers to p
 
 AdaBoost "iteratively adds classifiers, each time reweighting the dataset to focus the next classifier on where the current set makes errors" ([https://alliance.seas.upenn.edu/~cis520/wiki/index.php?n=lectures.boosting UPenn]). The iteration will stop when we start overfitting (cross-validation).
 
+'''Initialization'''
 
+Let's define the weights assigned to every training example <math>i=1..m</math>:
 
+<math>\omega_i=\frac{1}{m}</math>
+
+And the error function
+
+'''1. Choosing a new weak classifier'''
+
+For every ''training'' example, we compute the error of each weak classifier <math>h_i(\cdot)</math> and 
 
 == Discussion ==
 
