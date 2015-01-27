@@ -16,7 +16,7 @@ The input variables are scalars and the output space is categorical.
 
 In order to find the nearest ''example'' we want to minimize the distance between the new example <math>\overset{\star }{X}^{\mathbb{R}(1,n)}</math> and the <math>i^{th}</math> ''example'' <math>X_{i,n}</math>:
 
-<math>\epsilon = dist(\overset{\star }{X}-X_{i,:}) = ||\overset{\star }{X}-X_{i,:}|| = \overset{\star }{X}*X_{i,:}^T</math>
+<math>\epsilon = dist(\overset{\star }{X}-X_{i,:}) = ||\overset{\star }{X}-X_{i,:}|| = \overset{\star }{X}\cdot X_{i,:}^T</math>
 
 == Model and Learning ==
 
@@ -55,14 +55,14 @@ We want to be able to determine if a new ''example'' belongs to a class (1) or i
 
 Let's define our hyperplane by every <math>\overset{\star }{X}^{\mathbb{R}(1,n)}</math> that satisfies:
 
-<math>\overset{\star }{X} * \beta - \alpha = 0</math>
+<math>\overset{\star }{X} \cdot \beta - \alpha = 0</math>
 
 Being <math>\beta^{\mathbb{R}(n,1)}</math> and <math>\alpha^{\mathbb{R}}</math>.
 
 Then we can also define the boundary limit of 'the margin' area by the twin parallel hyperplanes:
 
-<math>\overset{\star }{X} * \beta - \alpha >= 1</math>
-<math>\overset{\star }{X} * \beta - \alpha <= -1</math>
+<math>\overset{\star }{X} \cdot \beta - \alpha >= 1</math>
+<math>\overset{\star }{X} \cdot \beta - \alpha <= -1</math>
 
 Our objective will be to maximize its distance <math>(\frac{2}{||\beta||})</math> by minimizing <math>||\beta||</math> as much as possible while at the same time keeping all the examples out of this region. The ''examples'' <math>X_i</math> or ''vectors'' that will be touching these hyperplanes are called ''Support Vectors'', which will be the ones responsible to determine the optimal boundary.
 
