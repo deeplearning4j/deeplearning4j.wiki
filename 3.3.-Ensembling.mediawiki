@@ -37,17 +37,26 @@ It is quite simple to implement ''bagging'', but the complexity of the algorithm
 
 == Data ==
 
-For ''classification'', input must be numeric and outputs categorical.
+For ''classification'', input <math>X</math> must be numeric and outputs <math>Y</math> categorical, although the way we prefer to express the category (only one) is by acquiring the value 1 if it belongs to the class or -1 if it doesn't.
 
 == Objective ==
 
-The main concept of '''AdaBoost''' is to choose a few dumb classifiers from a family <math>h_i(\cdot)</math>, and create a weighted average voting:
-
-<math>\widehat{Y}= \underset{i}{\sum }\beta_i \cdot h_i(\overset{\star}{X}) </math>
+The main concept of '''AdaBoost''' is to choose a few dumb classifiers from a family <math>h_i(\cdot)</math>, and create a weighted average voting. Each classifier will output a numerical value the sign of which will determine the class, and its magnitude will represent the certitude of such classification.
 
 == Model ==
 
+The final linear combination of ''weak classifiers'' will look like this:
+
+<math>\widehat{Y}= sign(\underset{t}{\sum }\beta_t \cdot h_t(\overset{\star}{X})) </math>
+
+The trick will be to choose which <math>h_i(\cdot)</math> dummy classifiers to pick (and in which order) and how to come up with the optimal weights <math>\beta_t</math> to combine them.
+
 == Learning ==
+
+AdaBoost "iteratively adds classifiers, each time reweighting the dataset to focus the next classifier on where the current set makes errors" ([https://alliance.seas.upenn.edu/~cis520/wiki/index.php?n=lectures.boosting UPenn]). The iteration will stop when we start overfitting (cross-validation).
+
+
+
 
 == Discussion ==
 
