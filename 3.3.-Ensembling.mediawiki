@@ -104,6 +104,8 @@ A good choice of <math>\beta_t</math> being:
 
 = Random Forests =
 
+[[https://i.imgur.com/JgEW3dl.png|caption]]
+
 == Data ==
 
 == Objective ==
