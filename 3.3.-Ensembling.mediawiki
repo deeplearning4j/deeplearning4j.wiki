@@ -49,7 +49,9 @@ The final linear combination of ''weak classifiers'' will look like this:
 
 <math>\widehat{Y}= sign(\underset{t}{\sum }\beta_t \cdot h_t(X_t)) </math>
 
-The trick will be to choose which <math>h_i(\cdot)</math> dummy classifiers to pick (and in which order) and how to come up with the optimal weights <math>\beta_t</math> to combine them.
+The trick will be to choose which <math>h_j(\cdot)</math> dummy classifiers to pick (and in which order) and how to come up with the optimal weights <math>\beta_t</math> to combine them.
+
+Note: we will be using subindex 'i' to refer to ''training examples'', the subindex 'j' to refer to the given set of <math>h_j(\cdot)</math> weak classifiers, and the subindex 't' to the order in which we pick each <math>h_t(\cdot)</math> classifier for every given iteration 't'.
 
 == Learning ==
 
@@ -61,11 +63,9 @@ Let's define the weights assigned to every training example <math>i=1..m</math>:
 
 <math>\omega_i=\frac{1}{m}</math>
 
-And the error function
-
 '''1. Choosing a new weak classifier'''
 
-For every ''training'' example, we compute the error of each weak classifier <math>h_i(\cdot)</math> and 
+For every ''training'' example, we compute the error of each weak classifier <math>h_t(\cdot)</math> and 
 
 == Discussion ==
 
