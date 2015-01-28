@@ -31,7 +31,7 @@ We are now ready to lay down a first numerical overview of our classification pe
 | 
 {| class="wikitable" style="border:none; float:left; margin-top:0;"
 !style="background:white; border:none;" colspan="2" rowspan="2"|
-!colspan="3" style="background:none;"| <math>Y</math><br> class
+!colspan="3" style="background:none;"| <math>Y</math>
 |-
 !<math>P</math>
 !<math>N</math>
