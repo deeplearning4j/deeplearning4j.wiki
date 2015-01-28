@@ -77,7 +77,7 @@ A random-guess binary classifier is represented by the diagonal line, which is n
 
 '''Discussion'''
 
-The ROC curve is robust to different ratios of positive vs. negative examples. However, it does not naturally allow to specify the size of the data nor other possible meaningful parameters.
+The ROC curve does not depend on the performance on the N examples.
 
 
 
