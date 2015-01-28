@@ -15,10 +15,10 @@ Our '''objective''' is to compare the relationship between <math>\widehat{Y}_A</
 * Number of '''False Negatives (FP)''' (where <math>\widehat{Y}_i = negative</math> and  <math>Y_i = positive</math>)
 
 In a nutshell:
-* TP and TN (or T) are the correctly classified examples
-* FP and FN (or F) are the mistakes
-* TP and FP (or P) should have been labeled as ''positive''
-* TN and FN (or N) should have been labeled as ''negative''.
+* TP and TN (or '''T''') are the correctly or ''truly'' classified examples
+* FP and FN (or '''F''') are the mistakes or ''falsely'' classified examples
+* TP and FP (or '''P''') should have been labeled as ''positive''
+* TN and FN (or '''N''') should have been labeled as ''negative''
 
 [http://en.wikipedia.org/wiki/Type_I_and_type_II_errors Type I and Type II Errors]
 
