@@ -93,7 +93,7 @@ Converesely, given a ''negative example'' <math>Y_j = N</math>, it can either be
 * <math>\widehat{Y}_j = \widehat{P} \Rightarrow FP</math>
 Either case, <math>TNR + FPR = 1</math>.
 
-Therefore, if we were to plot TNR vs. FNR, the graph would be symmetrical.
+Therefore, if we were to plot the ''negative'' version of the ROC curve (TNR vs. FNR), the graph would be symmetrical.
 
 = F1 score =
 
