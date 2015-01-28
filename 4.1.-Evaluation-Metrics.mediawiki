@@ -99,7 +99,13 @@ The ROC curve is sometimes referred to as '''Sensitivity vs. (1 - Specificity) c
 
 [http://en.wikipedia.org/wiki/Sensitivity_and_specificity Sensitivity and Specificity - Wikipedia]
 
-= Prescision and Recall =
+= Prescision and Recall - PR Curve =
+
+
+
+[[http://ivrgwww.epfl.ch/supplementary_material/RK_CVPR09/Images/prcurve_1000.jpg|caption]]
+
+
 
 [[http://palladian.ws/documentation/393x281xPrecisionRecallSets.png.pagespeed.ic.GyHyAt5t2K.png|caption]]
 
