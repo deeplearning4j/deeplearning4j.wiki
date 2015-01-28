@@ -57,7 +57,7 @@ When looking at a binary classifier, the most intuitive measure is '''accuracy''
 
 <math> \textrm{accuracy} = \frac{TP+TN}{TP+TN+FP+FN} = \frac{T}{all} </math>
 
-<math> \textrm{error rate} = \frac{TP+TN}{TP+TN+FP+FN} = \frac{T}{all} </math>
+<math> \textrm{error rate} = \frac{FP+TN}{FP+TN+FP+FN} = \frac{F}{all} </math>
 
 [http://en.wikipedia.org/wiki/Accuracy_and_precision Accuracy and Precision - Wikipedia]
 
