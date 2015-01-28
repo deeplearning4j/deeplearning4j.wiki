@@ -101,12 +101,13 @@ The ROC curve is sometimes referred to as '''Sensitivity vs. (1 - Specificity) c
 
 = Prescision and Recall =
 
-[[http://upload.wikimedia.org/wikipedia/commons/2/26/Precisionrecall.svg|caption]]
+[[http://palladian.ws/documentation/393x281xPrecisionRecallSets.png.pagespeed.ic.GyHyAt5t2K.png|caption]]
+
+
 
 [http://en.wikipedia.org/wiki/Precision_and_recall Precision and Recall - Wikipedia]
 
 = F1 score =
-
 
 [http://en.wikipedia.org/wiki/F1_score F1 Score - Wikipedia]
 
