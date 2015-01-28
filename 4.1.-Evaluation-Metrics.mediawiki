@@ -20,7 +20,7 @@ In a nutshell:
 * TP and FP (or '''P''') should have been labeled as ''positive''
 * TN and FN (or '''N''') should have been labeled as ''negative''
 
-[http://en.wikipedia.org/wiki/Type_I_and_type_II_errors Type I and Type II Errors]
+[http://en.wikipedia.org/wiki/Type_I_and_type_II_errors Type I and Type II Errors - Wikipedia]
 
 = Confusion Matrix =
 
@@ -36,7 +36,7 @@ We are now ready to lay down a first numerical overview of our classification pe
 !Cat
 !Dog
 |-
-!rowspan="3" style="height:6em;"|<div style="{{rotate|-90}}">Actual class</div>
+!rowspan="3" style="height:6em;"|Actual class</div>
 !Cat
 |5
 |3
