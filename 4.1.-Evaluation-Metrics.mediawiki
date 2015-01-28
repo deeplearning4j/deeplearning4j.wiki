@@ -47,7 +47,9 @@ We are now ready to lay down a first numerical overview of our classification pe
 |}
 |-
 
-This will give us a broad overview of how well our classifier is doing. In general we want the 'right guesses' T to be big and the 'mistakes' to be small. Confusion matrices can also be created for n-classes classifiers:
+This will give us a broad overview of how well our classifier is doing. In general we want the 'right guesses' T to be big and the 'mistakes' to be small.
+
+Confusion matrices can also be created for n-classes classifiers:
 
 [[http://i.stack.imgur.com/bgNdN.png|caption]]
 
