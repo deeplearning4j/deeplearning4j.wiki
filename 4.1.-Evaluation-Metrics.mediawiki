@@ -87,6 +87,7 @@ Given a ''positive example'' <math>Y_i = P</math>, it can either be classified a
 * <math>\widehat{Y}_i = \widehat{P} \Rightarrow TP</math>
 * <math>\widehat{Y}_i = \widehat{N} \Rightarrow FN</math>
 Either case, <math>TPR + FNR = 1</math>.
+
 Converesely, given a ''negative example'' <math>Y_j = N</math>, it can either be classified as:
 * <math>\widehat{Y}_j = \widehat{N} \Rightarrow TN</math>
 * <math>\widehat{Y}_j = \widehat{P} \Rightarrow FP</math>
