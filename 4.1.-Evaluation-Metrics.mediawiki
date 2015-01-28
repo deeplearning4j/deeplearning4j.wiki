@@ -47,13 +47,17 @@ We are now ready to lay down a first numerical overview of our classification pe
 |}
 |-
 
-= Accuracy =
+This will give us a broad overview of how well our classifier is doing. In general we want the 'right guesses' T to be big and the 'mistakes' to be small. Confusion matrices can also be created for n-classes classifiers.
 
-When looking at a binary classifier, the most intuitive measure we look at is its '''accuracy'''. It tells us the general '''probability''' of our classifier to '''get it right''', regardless of whether we are talking about P or N:
+[http://en.wikipedia.org/wiki/Confusion_matrix Confusion Matrix - Wikipedia]
 
-<math> accuracy = </math>
+= Accuracy and Error =
 
+When looking at a binary classifier, the most intuitive measure is '''accuracy'''. It tells us the general '''probability''' of our classifier to '''get it right''', regardless of whether we are talking about P or N examples. The complementary way to look at it is the '''error rate''', which we want as small as possible.
 
+<math> accuracy = \frac{TP+TN}{TP+TN+FP+FN} = \frac{T}{all} </math>
+
+<math> error rate= \frac{TP+TN}{TP+TN+FP+FN} = \frac{T}{all} </math>
 
 [http://en.wikipedia.org/wiki/Accuracy_and_precision Accuracy and Precision - Wikipedia]
 
