@@ -51,7 +51,7 @@ This will give us a broad overview of how well our classifier is doing. In gener
 
 [http://en.wikipedia.org/wiki/Confusion_matrix Confusion Matrix - Wikipedia]
 
-= Accuracy and Error =
+= Accuracy and Error Rate =
 
 When looking at a binary classifier, the most intuitive measure is '''accuracy'''. It tells us the general '''probability''' of our classifier to '''get it right''', regardless of whether we are talking about P or N examples. The complementary way to look at it is the '''error rate''', which we want as small as possible.
 
