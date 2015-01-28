@@ -3,12 +3,12 @@ Evaluating the performance of an algorithm is perhaps as important as the choice
 
 = Problem definition =
 
-Let's say we have two different binary (positive-negative) classifiers (A and B), the performance of which we want to compare. For us to be fair in the comparison, we will assume a number of things:
-* Both classifiers have been trained with the same data <math>X_{train}</math>, even using the same [http://en.wikipedia.org/wiki/Cross-validation_%28statistics%29 cross-validation] if any.
-* The performance metric will be done on a previously unseen ''testing'' set of examples <math>X_{test}</math>, the same for both classifiers.
-* We will assume that all the examples' classification carry the same importance.
+Let's say we have a '''binary classifier''' predicting the class ''positive'' (<math>\widehat{P}</math>) or ''negative'' (<math>\widehat{N}</math>) of various examples, and we want to know 'how well' it is doing. Good evaluation practices recommend:
+* To separate the database <math>X</math> in two subsets <math>X_{train}</math> and <math>X_{test}</math>, and avoid [http://en.wikipedia.org/wiki/Overfitting overfitting]. 
+* [http://en.wikipedia.org/wiki/Cross-validation_%28statistics%29 Cross-validate] your classification results with a number of different ''train''-''test'' splits.
+* We will assume that the correct classification of all examples has the same importance.
 
-Our '''objective''' is to compare the relationship between <math>\widehat{Y}_A</math> and <math>\widehat{Y}_B</math> with respect to <math>Y</math>, which are the labeled classes. The first step will be to count:
+Our '''objective''' is to compare the relationship between the predicted classes <math>\widehat{Y}</math> and the pre-labeled classification <math>Y</math>. The first step will be to count:
 * Number of '''True Positives (TP)''' (where <math>\widehat{Y}_i = Y_i = positive</math>).
 * Number of '''True Negatives (TN)''' (where <math>\widehat{Y}_i = Y_i = negative</math>).
 * Number of '''False Positives (FP)''' (where <math>\widehat{Y}_i = positive</math> and  <math>Y_i = negative</math>)
@@ -21,6 +21,39 @@ In a nutshell:
 * TN and FN (or '''N''') should have been labeled as ''negative''
 
 [http://en.wikipedia.org/wiki/Type_I_and_type_II_errors Type I and Type II Errors]
+
+= Confusion Matrix =
+
+We are now ready to lay down a first numerical overview of our classification performance, also called '''contingency table'''.
+
+{|
+|-
+| 
+{| class="wikitable" style="border:none; float:left; margin-top:0;"
+!style="background:white; border:none;" colspan="2" rowspan="2"|
+!colspan="3" style="background:none;"| Predicted<br> class
+|-
+!Cat
+!Dog
+!Rabbit
+|-
+!rowspan="3" style="height:6em;"|<div style="{{rotate|-90}}">Actual class</div>
+!Cat
+|5
+|3
+|0
+|-
+!Dog
+|2
+|3
+|1
+|-
+!Rabbit
+|0
+|2
+|11
+|}
+|-
 
 = Accuracy =
 
