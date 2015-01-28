@@ -95,13 +95,19 @@ Either case, <math>TNR + FPR = 1</math>.
 
 Therefore, if we were to plot the ''negative'' version of the ROC curve (TNR vs. FNR), the graph would be symmetrical.
 
+The ROC curve is sometimes referred to as '''Sensitivity vs. (1 - Specificity) curve'''.
+
+[http://en.wikipedia.org/wiki/Sensitivity_and_specificity Sensitivity and Specificity - Wikipedia]
+
+= Prescision and Recall =
+
+[[http://upload.wikimedia.org/wikipedia/commons/2/26/Precisionrecall.svg|caption]]
+
+[http://en.wikipedia.org/wiki/Precision_and_recall Precision and Recall - Wikipedia]
+
 = F1 score =
 
 
-[http://en.wikipedia.org/wiki/Precision_and_recall Precision and Recall - Wikipedia]
-[http://en.wikipedia.org/wiki/Sensitivity_and_specificity Sensitivity and Specificity - Wikipedia]
 [http://en.wikipedia.org/wiki/F1_score F1 Score - Wikipedia]
-
-= Prescision/Recall Tradeoffs =
 
 
