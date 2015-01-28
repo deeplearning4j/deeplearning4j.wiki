@@ -24,7 +24,7 @@ In a nutshell:
 
 = Accuracy =
 
-When looking at a binary classifier, the most intuitive measure we look at is its '''accuracy'''. It tells us the general probability of our classifier to 'get it right', regardless of whether we are talking about P or N:
+When looking at a binary classifier, the most intuitive measure we look at is its '''accuracy'''. It tells us the general '''probability''' of our classifier to '''get it right''', regardless of whether we are talking about P or N:
 
 <math> accuracy = </math>
 
