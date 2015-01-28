@@ -2,6 +2,8 @@ Evaluating the performance of an algorithm is perhaps as important as the algori
 
 = Definitions =
 
+Accuracy
+
 True-false positive-negatives
 
 Precision-recall
