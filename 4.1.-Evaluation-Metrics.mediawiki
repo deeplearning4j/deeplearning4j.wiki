@@ -81,7 +81,8 @@ The '''ROC curve''' is a way to compare different binary classifiers independent
 
 A random-guess binary classifier is represented by the diagonal line, which is normally drawn. If your classifier drops below the diagonal it means it's guessing the opposite. An ideal classifier is going to have ''true positives'' = 1 and ''false positives'' = 0, so it will be located in the upper left side of the curve. Generally speaking, the closer to the ideal classifier the curve approaches, the better the classifier. In the example graph shown above, however, the three compared classifiers cross in some points, so the choice of the best classifier will depend on other constraints like the maximum ratio of ''false positives'' as explained in the autonomous car example.
 
-A priori, we might wonder what happens with the TN and FN. Here is a clarification.
+A priori, we might wonder what happens with the TN and FN. Here is a clarification:
+
 Given a ''positive example'' <math>Y_i = P</math>, it can either be classified as:
 * <math>\widehat{Y}_i = \widehat{P} \Rightarrow TP</math>
 * <math>\widehat{Y}_i = \widehat{N} \Rightarrow FN</math>
