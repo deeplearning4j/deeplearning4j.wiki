@@ -103,11 +103,14 @@ The ROC curve is sometimes referred to as '''Sensitivity vs. (1 - Specificity) c
 
 
 
+
+[[http://palladian.ws/documentation/393x281xPrecisionRecallSets.png.pagespeed.ic.GyHyAt5t2K.png|caption]]
+
+
 [[http://ivrgwww.epfl.ch/supplementary_material/RK_CVPR09/Images/prcurve_1000.jpg|caption]]
 
 
 
-[[http://palladian.ws/documentation/393x281xPrecisionRecallSets.png.pagespeed.ic.GyHyAt5t2K.png|caption]]
 
 
 
@@ -117,7 +120,7 @@ The ROC curve is sometimes referred to as '''Sensitivity vs. (1 - Specificity) c
 
 [http://en.wikipedia.org/wiki/F1_score F1 Score - Wikipedia]
 
-= Visual Summary =
+= Cheat-sheet =
 
 [[http://deeplearning4j.org/img/ml_evaluation_summary.png|caption]]
 
