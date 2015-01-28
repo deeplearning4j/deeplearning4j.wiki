@@ -55,9 +55,9 @@ This will give us a broad overview of how well our classifier is doing. In gener
 
 When looking at a binary classifier, the most intuitive measure is '''accuracy'''. It tells us the general '''probability''' of our classifier to '''get it right''', regardless of whether we are talking about P or N examples. The complementary way to look at it is the '''error rate''', which we want as small as possible.
 
-accuracy <math>= \frac{TP+TN}{TP+TN+FP+FN} = \frac{T}{all} </math>
+<math> accuracy = \frac{TP+TN}{TP+TN+FP+FN} = \frac{T}{all} </math>
 
-error rate <math>= \frac{TP+TN}{TP+TN+FP+FN} = \frac{T}{all} </math>
+<math> error_rate = \frac{TP+TN}{TP+TN+FP+FN} = \frac{T}{all} </math>
 
 [http://en.wikipedia.org/wiki/Accuracy_and_precision Accuracy and Precision - Wikipedia]
 
