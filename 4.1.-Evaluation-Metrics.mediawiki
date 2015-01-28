@@ -4,8 +4,8 @@ Evaluating the performance of an algorithm is perhaps as important as the choice
 = Problem definition =
 
 Let's say we have two different binary (positive-negative) classifiers (A and B), the performance of which we want to compare. For us to be fair in the comparison, we will assume a number of things:
-* Both classifiers have been trained with the same data <math>X_train</math>, even using the same [http://en.wikipedia.org/wiki/Cross-validation_%28statistics%29 cross-validation] if any.
-* The performance metric will be done on a previously unseen ''testing'' set of examples <math>X_test</math>, the same for both classifiers.
+* Both classifiers have been trained with the same data <math>X_{train}</math>, even using the same [http://en.wikipedia.org/wiki/Cross-validation_%28statistics%29 cross-validation] if any.
+* The performance metric will be done on a previously unseen ''testing'' set of examples <math>X_{test}</math>, the same for both classifiers.
 * We will assume that all the examples' classification carry the same importance.
 
 Our '''objective''' is to compare the relationship between <math>\widehat{Y}_A</math> and <math>\widehat{Y}_B</math> with respect to <math>Y</math>, which are the real classes. The first step will be to label and count:
