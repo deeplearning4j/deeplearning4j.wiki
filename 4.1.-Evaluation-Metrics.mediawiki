@@ -126,7 +126,7 @@ We can again plot the ''Precision-Pecall'' (PR) Curve by moving the classifier's
 
 [http://en.wikipedia.org/wiki/Precision_and_recall Precision and Recall - Wikipedia]
 
-= F1 score =
+= F1 Score =
 
 [http://en.wikipedia.org/wiki/F1_score F1 Score - Wikipedia]
 
