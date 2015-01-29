@@ -104,7 +104,7 @@ The ROC curve is sometimes referred to as '''Sensitivity vs. (1 - Specificity) c
 
 = Prescision and Recall - PR Curve =
 
-The '''PR Curve''' is another way to interpret the effect of the ''boundary threshold'' 
+The '''PR Curve''' is another way to interpret the effect of the ''boundary threshold'' effect on our classifier. It measures the ''usefulness'' and the ''completeness'' of the classification.
 
 [[http://palladian.ws/documentation/393x281xPrecisionRecallSets.png.pagespeed.ic.GyHyAt5t2K.png|caption]]
 
@@ -122,7 +122,7 @@ From the above diagram, '''recall''' represents the fraction of the ''positive e
 
 [[http://ivrgwww.epfl.ch/supplementary_material/RK_CVPR09/Images/prcurve_1000.jpg|caption]]
 
-
+We can again plot the ''Precision-Pecall'' (PR) Curve by moving the classifier's ''boundary threshold''.
 
 
 
