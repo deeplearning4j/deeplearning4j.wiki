@@ -74,10 +74,12 @@ We will differentiate the output data <math>Y</math> with the data provided by t
 ''' Performance '''
 
 # [[4.1.-Evaluation-Metrics|Evaluation Metrics]]
+#* Confusion Matrix
+#* Accuracy and Error Rate
 #* ROC Curve
-#* F1 score
-#* Confusion Matrices
-#* Prescision/Recall Tradeoffs
+#* Precision and Recall
+#* PR Curve
+#* F1 Score
 
 
 '''Deep Learning'''
