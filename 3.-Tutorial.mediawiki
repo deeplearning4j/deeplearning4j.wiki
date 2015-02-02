@@ -34,7 +34,7 @@ Output data will be <math>Y</math>, which is another 2D array with:
 * <math>m</math> ''rows'' (which express the number of ``examples``, same as <math>X</math>)
 * <math>o</math> ''columns'' (which is the number of desired ''outputs'' per ''example'')
 
-Our model will consist of a learned function <math>f(\cdot)</math> that will eat ''examples''  <math>X</math> and return expected outputs  <math>\widehat{Y}</math>:
+Our model will consist of a learned function <math>f(\cdot)</math> that will eat ''examples''  <math>X</math> and return expected outputs  <math>\widehat{Y}</math>, differentiating them to the real outputs <math>Y</math>:
 
 <math>\widehat{Y} = f(X)</math>
 
@@ -43,16 +43,14 @@ We will express by <math>(X|Y)</math> the matrix built with both <math>X</math> 
 An array <math>X</math> can also be expressed as <math>X ^{\mathbb{R}(m,n)}</math>, since it is a 2D <math>m</math> by <math>n</math> array, which will be useful for describing multi-dimensional arrays.
 
 If we want to refer to a specific element of an array:
-* <math>X_{i,j}</math> refers to the <math>i</math>th ''row'' and <math>j</math>th ''column''.
-* <math>X_{i,:}</math> will refer to the <math>i</math>th ''row'' of <math>X</math>,
-* whereas <math>X_{:,j}</math> will refer to the <math>j</math>th ''column''.
+* <math>X_{m,n}</math> refers to the <math>m^{th}</math> ''row'' and <math>n^{th}</math> ''column''.
+* <math>X_m</math> will refer to the <math>m^{th}</math> ''row'' of <math>X</math>,
+* whereas <math>X_n</math> will refer to the <math>n^{th}</math> ''column''.
+* 
+
 Indexes start with 1.
 
-Expressions like <math>X_{:,a:b}</math> will select the sub-matrix delimited by columns <math>a</math> and <math>b</math>, both included.
-
-We will differentiate the output data <math>Y</math> with the data provided by the model <math>\widehat{Y}</math>.
-
-
+Expressions like <math>X_{n_1:n_2}</math> will select the sub-matrix delimited by columns <math>n_1</math> and <math>n_2</math>, both included.
 
 = Outline =
 
