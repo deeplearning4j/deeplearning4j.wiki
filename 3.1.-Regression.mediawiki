@@ -4,35 +4,29 @@ By '''regression''' we understand the desire of predicting or anticipating the o
 
 [[http://upload.wikimedia.org/wikipedia/commons/3/3a/Linear_regression.svg|caption]]
 
-== Data ==
-
-It expects numerical (non-categorical) '''structured''' data, even if it's 1=ture and 0=false.
-The training data set contains the desired outcome, so it is a '''supervised''' training.
-
-There are all sorts of performance metrics that are used describe the model's performance ''training'' set. However it is prudent to extract a random set of examples for ''testing'' purposes, to see how well the ''model'' generalizes and avoid ''overfitting''.
-
 == Objective ==
 
-We want to be able to predict future values we don't know the outcome of. Being the model so simple, we can also interpret the <math>\beta</math> matrix and say if there is any positive/negative correlation between the input <math>X</math> and the output <math>Y</math>.
+We want to be able to predict ''unseen'' values we don't know the outcome of <math>\widehat{Y}_{unseen}</math>, given some new examples <math>X_{unseen}</math>.
+
+In the one-dimensional case <math>N=1</math> and <math>O=1</math>, we can also interpret the scalar <math>\beta</math> and say if there is any positive/negative correlation between the input <math>X</math> and the output <math>Y</math>, by observing <math>\beta</math>`s sign.
 
 == Model ==
 
 It can be expressed in mathematical terms by:
 
-<math>\widehat{P} =  X * \beta</math>
+<math>\widehat{Y} =  X * \beta</math>
 
-Where:
-* <math>X^{\mathbb{R}(m,n)}</math>
-* <math>\widehat{Y}^{\mathbb{R}(m,o)}</math>
-* <math>\beta_o^{\mathbb{R}(n,o)}</math>
+In order to take into account non-centered normal distributions (which is one of the assumptions in the model), we could remove the mean from every column <math>X_n</math> and <math>Y_o</math>, which are <math>N+O</math> ''stochastic variables'', and then add their mean back at the end.
 
-In order to take into account non-centered normal distributions (which is one of the assumptions in the model), we could remove the mean from every <math>X_{:,n}}</math> and <math>Y_{:,o}}</math>, which is <math>n+o</math> ''stochastic variables'', and then their mean back at the end. Alternatively, it is normally simpler to just create a new <math>\widetilde{X}=(1|X)</math>, being <math>1^{\mathbb{R}(m,1)}</math> a ''column'' vector full of ones.
+Alternatively, it is normally simpler to just create a new <math>\widetilde{X}=(1|X)</math>, being <math>1^{\mathbb{R}(m,1)}</math> a ''column'' vector full of ones.
 
 == Learning ==
 
-There is a number of different methods to learn the ''weights'' out there. The simplest one is the '''Least Squares''' method (LS). It minimizes the following ''error function'', which is the same as minimizing the ''average of the squared prediction error'' for every different ''regressor'' <math>o</math>:
+There is a number of different methods to learn the ''weights'' out there. The simplest one is the '''Least Squares''' method (LS). It minimizes the following ''error function'' <math>\epsilon</math>, which is the same as minimizing the ''average of the squared prediction error'' for every different ''regressor'' <math>o</math>:
 
-<math>\epsilon = \sum_{i=1}^m (\widehat{Y}_{i,o}-Y_{i,o})^2</math>
+<math>\epsilon = \sum_{i=1}^m (\widehat{Y}_o-Y_o)^2</math>
+
+where <math>(\cdot)^2</math> expresses the dot product.
 
 In a nutshell, the '''straight-forward''' learning equation is:
 
@@ -40,9 +34,9 @@ In a nutshell, the '''straight-forward''' learning equation is:
 
 == Discussion ==
 
-This model cuts the <math>X</math> hyperspace with a hyperplane, where all the 'dots' of every predictor 'o' are supposed to be close to. In a general case, expecting the output to be a linear combination of the input variables is quite a bad predictor. One of the strongest assumption of the model is that we are dealing with stochastic variables with normal distributions. The upside, however, its simplicity and guarantee of finding a result.
+This model cuts the <math>X</math> hyperspace with a hyperplane, where all the 'dots' of every predictor 'o' are supposed to be close to, its distance from the hyperplane being an unpredictable noise. In the general case, expecting the output to be a ''linear combination'' of the input variables is quite a bad predictor. One of the strongest assumption of the model is that we are dealing with stochastic variables with normal distributions. The upside, however, its simplicity and guarantee of finding a result.
 
-A common practice is to add extra columns to <math>X</math> by making non-linear transformations of one or more of the previously existing variables. The output is not considered a linear combination of the variables anymore but a more intricate relationship. This leads on the one hand to a combinatory explosion of possibilities, and on the other hand to an even greater explosion of computational time requirements if we keep adding non-linear combinations. The rule of thumb is that unless we understand the nature of the input variables and the need of a specific non-linear normalization, the result of adding non-linearities only results in a waste of time.
+A common practice for boosting its performance is to add extra columns to <math>X</math>, produced by making non-linear transformations of one or more of the previously existing variables. The output is will not be a linear combination of <math>X</math> anymore but a more intricate relationship. This leads on the one hand to a combinatory explosion of possibilities, and on the other hand to an even greater explosion of computational time requirements if we keep adding non-linear combinations. The rule of thumb is that unless we understand the nature of the input variables and the need of a specific non-linear normalization, the result of adding non-linearities only results in a waste of time.
 
 == Further reading ==
 
@@ -56,20 +50,17 @@ A common practice is to add extra columns to <math>X</math> by making non-linear
 
 This model can be seen as a '''generalization''' of the ''linear regression'' model by taking the hyperplane and shaping it differently with a non-linear function, in this case a sigmoid function.
 
-== Data ==
-
-The input variables are expected to be numerical (non-categorical).
-As the above image depicts, this model typically expects to predict variables that take values 0 or 1. It commonly expresses that either one thing (0) or another (1) has happened experimentally, which can be seen as ''categorical'' values.
-
 == Objective ==
 
-Again, like the linear model, we want to predict the outcome of the observed phenomenon. Since the sigmoid function takes values between 0 and 1, it can be interpreted as the probability <math>P</math> of an event happening. In statistics, when talking about a [http://en.wikipedia.org/wiki/Bernoulli_distribution Bernoulli Distriburion], we define the fraction <math>\frac{P}{1-P}</math> as the ''odds'' of an event happening which, as the formula indicates, expresses the amount of times the probability of an event is likely to happen over not happening. Additionally, its natural log <math>ln(\frac{P}{1-P})</math> is called the ''logit''.
+As the above image depicts, this model typically expects to predict variables that take values 0 or 1. It commonly expresses that either one event (0) or another (1) has happened experimentally, which can be seen as ''categorical'' values.
+
+Again, like the linear model, we want to predict the outcome of the observed phenomenon. Since the sigmoid function takes values between 0 and 1, it can be interpreted as the probability <math>P\equiv Y</math> of an event happening. In statistics, when talking about a [http://en.wikipedia.org/wiki/Bernoulli_distribution Bernoulli Distriburion], we define the fraction <math>\frac{P}{1-P}</math> as the ''odds'' of an event happening which, as the formula indicates, expresses the proportion an event is likely to happen over not happening. Additionally, its natural log <math>ln(\frac{P}{1-P})</math> is called the ''logit''.
 
 == Model ==
 
-When we consider the output <math>Y</math> being a probability <math>P</math>, and add a non-linear function <math>f(\cdot)</math>, we end up with:
+This can be seen a non-linear function <math>f(\cdot)</math> applied on top of the previously discussed linear model, in particular a sigmoid function:
 
-<math>\widehat{P} = f(X*\beta)=\frac{1}{1+e^{-X*\beta}} \Rightarrow ln(\frac{\widehat{P}}{1-\widehat{P}})=X*\beta</math>
+<math>\widehat{P} \equiv Y = f(X*\beta)=\frac{1}{1+e^{-X*\beta}} \Rightarrow ln(\frac{\widehat{P}}{1-\widehat{P}})=X*\beta</math>
 
 Where:
 * <math>X^{\mathbb{R}(m,n)}</math>
