@@ -22,23 +22,23 @@ Most of the time, we will be having a number of elements common to any learning 
 = Notation =
 
 In general:
-* Upper case letters like <math>X</math> are arrays
-* Lower case letters like <math>i</math> or <math>m</math> are a scalars
+* Upper case letters like <math>X</math> are arrays (except dimension M, N, O)
+* Lower case letters like <math>m</math> or <math>i</math> are a scalars
 * The parameters to learn will be Greek letters like <math>\alpha</math> or <math>\beta</math>, which will normally also be an array.
 
 Input data will be <math>X</math>, which is a 2D array with:
-* <math>m</math> ''rows'' (which express the number of ``examples``)
-* <math>n</math> ''columns'' (which is the number of observed ''dimensions'')
+* <math>M</math> ''rows'' (which express the number of ``examples``, scalar)
+* <math>N</math> ''columns'' (which is the number of observed ''dimensions'', also scalar)
 
 Output data will be <math>Y</math>, which is another 2D array with:
-* <math>m</math> ''rows'' (which express the number of ``examples``, same as <math>X</math>)
-* <math>o</math> ''columns'' (which is the number of desired ''outputs'' per ''example'')
+* <math>M</math> ''rows'' (which express the number of ``examples``, same as <math>X</math>)
+* <math>O</math> ''columns'' (which is the number of desired ''outputs'' per ''example'', scalar)
 
-Our model will consist of a learned function <math>f(\cdot)</math> that will eat ''examples''  <math>X</math> and return expected outputs  <math>\widehat{Y}</math>, differentiating them to the real outputs <math>Y</math>:
+Our model will consist of a learned function <math>f(\cdot)</math> that will eat ''examples''  <math>X</math> and return predicted outputs <math>\widehat{Y}</math>, differentiating them from the real outputs <math>Y</math>:
 
 <math>\widehat{Y} = f(X)</math>
 
-We will express by <math>(X|Y)</math> the matrix built with both <math>X</math> and <math>Y</math> next to each other, resulting in a matrix of <math>m</math> ''rows'' and <math>n+o</math> ''columns''.
+We will express by <math>(X|Y)</math> the matrix built with both <math>X</math> and <math>Y</math> next to each other, resulting in a matrix of <math>M</math> ''rows'' and <math>N+O</math> ''columns''.
 
 An array <math>X</math> can also be expressed as <math>X ^{\mathbb{R}(m,n)}</math>, since it is a 2D <math>m</math> by <math>n</math> array, which will be useful for describing multi-dimensional arrays.
 
@@ -46,7 +46,6 @@ If we want to refer to a specific element of an array:
 * <math>X_{m,n}</math> refers to the <math>m^{th}</math> ''row'' and <math>n^{th}</math> ''column''.
 * <math>X_m</math> will refer to the <math>m^{th}</math> ''row'' of <math>X</math>,
 * whereas <math>X_n</math> will refer to the <math>n^{th}</math> ''column''.
-* 
 
 Indexes start with 1.
 
