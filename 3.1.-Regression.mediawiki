@@ -64,11 +64,13 @@ This can be seen a non-linear function <math>f(\cdot)</math> applied on top of t
 
 == Learning ==
 
-The beauty of the above mathematical transformation is that, the equivalence can also be expressed as:
+The beauty of the above mathematical transformation is that, making the following transformation:
 
-<math>\widetilde{P}=ln(\frac{P}{1-P})</math>
+<math>\widetilde{P} \equiv ln(\frac{P}{1-P})</math>
 
-Which is pretty similar to the linear model, and will let us use the same algorithm for learning with a few extra steps.
+The problem then transforms into:
+
+<math>\widetilde{P} = X*\beta</math>
 
 Therefore, the learning will be performed as the linear model:
 
