@@ -38,9 +38,16 @@ Output data will be <math>Y</math>, which is another 2D array with:
 * <math>M</math> ''rows'' (which express the number of ``examples``, same as <math>X</math>)
 * <math>O</math> ''columns'' (which is the number of desired ''outputs'' per ''example'', scalar)
 
-Our model will consist of a learned function <math>f(\cdot)</math> that will eat ''examples''  <math>X</math> and return predicted outputs <math>\widehat{Y}</math>, differentiating them from the real outputs <math>Y</math>:
+Our ''model'' will consist of a learned function <math>f(\cdot)</math> that will eat ''examples''  <math>X</math> and return predicted outputs <math>\widehat{Y}</math>, differentiating them from the real outputs <math>Y</math>:
 
 <math>\widehat{Y} = f(X)</math>
+
+If necessary, we can specify what we give our model to eat:
+* <math>X_{train}</math> for the training set, or
+* <math>X_{test}</math> for the test set.
+Their dimension will also have the ''train'' or ''test'' subindices, like <math>M_{train}</math>.
+
+We will specify by <math>\overset{\star }X_m</math> a specific ''example''.
 
 We will express by <math>(X|Y)</math> the matrix built with both <math>X</math> and <math>Y</math> next to each other, resulting in a matrix of <math>M</math> ''rows'' and <math>N+O</math> ''columns''.
 
@@ -51,9 +58,9 @@ If we want to refer to a specific element of an array:
 * <math>X_m</math> will refer to the <math>m^{th}</math> ''row'' of <math>X</math>,
 * whereas <math>X_n</math> will refer to the <math>n^{th}</math> ''column''.
 
-Indices like <math>m</math> can take values from with 1 their capital letter, for example, <math>m = {1:M}</math>.
+Indices like <math>m</math> can take values from with 1 to their capital letter, for example, <math>m = {1:M}</math>.
 
-Expressions like <math>X_{n_1:n_2}</math> will select the sub-matrix delimited by columns <math>n_1</math> and <math>n_2</math>, both included.
+Expressions like <math>X_{m_1:m_2}</math> will select the sub-matrix delimited by ''rows'' <math>m_1</math> and <math>m_2</math>, both included.
 
 = Outline =
 
