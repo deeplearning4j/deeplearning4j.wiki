@@ -13,7 +13,7 @@ The following classifiers are commonly used in Deep Learning as the final step o
 
 = Nearest Neighbor Classifier (NN) =
 
-The general concept behind this method is to find within the training set which ''example'' is the closest given a distance metric (which is normally [http://en.wikipedia.org/wiki/Euclidean_distance Euclidean]), and return the ''class'' this particular ''example'' belongs to.
+Given a new example <math>X_m_{unknown}</math>, the general concept behind this method is to find, within the ''training set'', which ''example'' <math>X_m_{train}</math> is the closest, given a distance metric (which is normally [http://en.wikipedia.org/wiki/Euclidean_distance Euclidean]), and return the ''class'' this particular ''example'' belongs to <math>\widehat{Y}_m_{unknown} = Y_m_{train}</math>.
 
 [[http://upload.wikimedia.org/wikipedia/commons/e/e9/Map1NNReducedDataSet.png|caption]]
 
