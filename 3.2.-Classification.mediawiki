@@ -2,11 +2,11 @@ A '''classifier''' tells us what ''class'' an ''event'' or ''example'' belongs t
 
 However, we normally prefer to additionally know the estimated confidence of this ''example'' belonging to all of the ''classes'', which gives us more information about the uncertainty of the classifier. This is why a ''classifier'' can be seen as a ''regressor'' where the error function <math>\epsilon</math> is computed differently (see the Evaluation Metrics section).
 
-A '''binary classifier''' can thus consist of a scalar output <math>\widehat{Y}_m</math> expressing the confidence of that particular ''example'' <math>X_m</math> belonging to the class <math>m</math>. Values above the ''boundary threshold'' <math>\alpha_m</math> will be considered belonging to class <math>m</math>, and those below will be considered ''not'' to belong to class <math>m</math>. The typical ''boundary threshold'' <math>\alpha_m</math> chosen is 0, which simplifies things because:
+A '''binary classifier''' can thus consist of a scalar output <math>\widehat{Y}_m</math> expressing the confidence of that particular ''example'' <math>X_m</math> belonging to the class <math>m</math>. Values above the ''boundary threshold'' <math>\gamma_m</math> will be considered belonging to class <math>m</math>, and those below will be considered ''not'' to belong to class <math>m</math>. The typical ''boundary threshold'' <math>\gamma_m</math> chosen is 0, which simplifies things because:
 * Class belonging will be observed by <math>sign(\widehat{Y}_m)</math>.
 * Confidence value can be seen as <math>abs(\widehat{Y}_m)</math>.
 
-In such a case (where <math>\alpha_m = 0</math>), the supervised output <math>Y_{mn}</math> will typically take values <math>\left \{  -1,1\right \}</math>, and we will consider <math>Y ^{\mathbb{R}(N,O)}</math> instead. An '''o-classes classifier''' can be built out of ''' 'o' binary classifiers''' by making a ''winner-takes-all'' among all the 'o' opinions.
+In such a case (where <math>\gamma_m = 0</math>), the supervised output <math>Y_{mn}</math> will typically take values <math>\left \{  -1,1\right \}</math>, and we will consider <math>Y ^{\mathbb{R}(N,O)}</math> instead. An '''O-classes classifier''' can be built out of ''' 'O' binary classifiers''' by making a ''winner-takes-all'' among all the 'O' opinions.
 
 The following classifiers are commonly used in Deep Learning as the final step of an ''unsupervised'' learning algorithm, as to 'agree' on what is what, sort of 'agreeing' to speak the same language. This last step is thus ''supervised''.
 
@@ -18,9 +18,9 @@ Given a new example <math>X_i^{unseen}</math>, the general concept behind this m
 
 == Objective ==
 
-This classifier is categorical, can have several classes, and gives no information about confidence.
+This classifier is categorical, can predict 'O' several classes, and gives no information about confidence.
 
-<math>Y ^{\mathbb{R}(N,1)}</math> taking <math>O</math> different categorical values.
+<math>Y ^{\mathbb{R}(N,1)}</math> taking 'O' different categorical values.
 
 In order to find the nearest ''example'' we want to minimize the distance <math>dist(\cdot)</math> between the new example <math>X_{i}^{\mathbb{R}(1,n)}</math> and the <math>m^{th}</math> ''training example'' <math>X_{m}^{train}</math>:
 
@@ -51,28 +51,26 @@ Despite of these improvements, a Nearest-Neighbor Classifier is very dependent o
 
 = Support Vector Machine Classifier (SVM) =
 
-A '''SVM''' is a binary classifier. If we want to create a classifier with 'k' classes, we can simply create 'k' SVM classifiers that estimate whether an ''example'' belongs to class 'k' (1) or it doesn't (-1). Then we can make a winner-takes-all voting.
+A '''SVM''' is a binary classifier, we will thus consider:
+
+<math>Y ^{\mathbb{R}(N,O)}</math> taking values <math>\left \{  -1,1\right \}</math>
 
 [[http://upload.wikimedia.org/wikipedia/commons/b/b5/Svm_separating_hyperplanes_%28SVG%29.svg|caption]]
 
-== Data ==
-
-The output <math>Y</math> is expected to be <math>\epsilon {{-1,1}}</math>, so its dimension 'o' = 1. We will refer to every <math>i^{th}</math> example of it by <math>Y_i</math>. Also, we will refer to the <math>i^{th}</math> example of <math>X</math> by <math>X_i</math>, which will be <math>X_i</math> a row vector of dimension 'n'.
-
 == Objective ==
 
-We want to be able to determine if a new ''example'' belongs to a class (1) or it doesn't (-1). 
+We want to be able to determine if an ''example'' <math>X_m</math> belongs to a class 'O' or not, by looking at the sign of the prediction <math>sign(\widehat{Y}_m)</math>. 
 
-Let's define our hyperplane by every <math>\overset{\star }{X}^{\mathbb{R}(1,n)}</math> that satisfies:
+Let's define our hyperplane 'i' by every <math>X_{i}^{\mathbb{R}(1,n)}</math> that satisfies:
 
-<math>\overset{\star }{X} \cdot \beta - \alpha = 0</math>
+<math>X_{i} \cdot \beta - \alpha = 0</math>
 
 Being <math>\beta^{\mathbb{R}(n,1)}</math> and <math>\alpha^{\mathbb{R}}</math>.
 
-Then we can also define the boundary limit of 'the margin' area by the twin parallel hyperplanes:
+Then we can also define the boundary limit of 'the margin' area by the twin parallel hyperplanes 'i1' and 'i2':
 
-* <math>\overset{\star }{X} \cdot \beta - \alpha \geq 1</math>
-* <math>\overset{\star }{X} \cdot \beta - \alpha \leq -1</math>
+* <math>X_{i1} \cdot \beta - \alpha \geq 1</math>
+* <math>X_{i2} \cdot \beta - \alpha \leq -1</math>
 
 Our objective will be to maximize its distance <math>(\frac{2}{||\beta||})</math> by minimizing <math>||\beta||</math> as much as possible while at the same time keeping all the examples out of this region. The ''examples'' <math>X_i</math> or ''vectors'' that will be touching these hyperplanes are called ''Support Vectors'', which will be the ones responsible to determine the optimal boundary.
 
