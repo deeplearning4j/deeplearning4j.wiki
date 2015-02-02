@@ -4,7 +4,7 @@ A '''binary classifier''' will thus normally consist of a scalar output <math>\w
 * Class belonging will be observed by <math>sign(\widehat{Y}_m)</math>.
 * Confidence value can be seen as <math>abs(\widehat{Y}_m)</math>.
 
-In this case (where <math>\alpha_m = 0</math>), the supervised output <math>Y_{mn}</math> will typically take values <math>{-1,1}</math>.
+In this case (where <math>\alpha_m = 0</math>), the supervised output <math>Y_{mn}</math> will typically take values <math>{{-1,1}}</math>.
 
 An '''o-classes classifier''' can be built out of '''o-binary classifiers''' by making a ''winner-takes-all'' among all the 'o' opinions. Therefore, we will be mainly talking about ''binary classifiers'' from here on.
 
