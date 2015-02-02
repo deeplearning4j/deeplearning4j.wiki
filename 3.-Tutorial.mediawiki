@@ -1,23 +1,14 @@
 = Machine Learning vs. Deep Learning =
 
-In general, we define '''Machine Learning''' (ML) algorithms as models that follow well defined mathematical descriptions. We can explore their innermost parameters and generally make sense of them.
+In general, we define '''Machine Learning''' (ML) algorithms as models that follow 'fairly simple' mathematical descriptions. We can explore their innermost parameters and generally make sense of them semantically.
 
-We differentiate them from '''Deep Learning''' (DL) algorithms by our ability to understand each and every parameter, which is a consequence of its complexity. Generally speaking, a DL algorithm can be seen as a stack of different ML algorithms, a superstructure of several ML layers.
+We differentiate them from '''Deep Learning''' (DL) algorithms, which take the word ''deep'' from its big number of parameters and the extra effort needed to understand them. Generally speaking, a DL algorithm can be seen as a stack of different ML algorithms, a superstructure of several ML layers.
 
 Most of the time, we will be having a number of elements common to any learning problem:
 
-* '''Data''', which the model will be using to ''learn'' from, and can also used for ''testing'' the performance of the model.
-** Data can be ''structured'' (mostly ML) or ''unstructured'' (typically indicates DL) data.
-** The learning method can be ''supervised'' (mostly ML, but also DL) or ''unsupervised'' (DL).
-* '''Objective''', which is the outcome we expect to get from the model, like ''segmentation'', ''prediction'', etc. It is tightly related with the ''cost function'' or ''error function'' that we want to optimize. We can differentiate between:
-** ''supervised'' or 
-** ''unsupervised'' learning objectives. 
-* '''Model''', or also understood as the overall algorithmic/mathematical ''approach'' that we code, which in turn will normally consist of:
-** ''structure'' and
-** ''learning algorithm'', that will modify some ''weights''.
-*'''Learning''' will then be performed, either with a:
-** ''straight-forward'' equation (typically ML), or a
-** ''step-by-step'' process through iteration among ''examples'' and repeating the process in ''epochs''.
+* '''Objective''', which is the outcome we expect to get from the model, like ''segmentation'', ''prediction'', etc. It is tightly related with the ''cost function'' or ''error function'' that we want to optimize.
+* '''Model''', or also understood as the overall algorithmic/mathematical ''approach'' that we code.
+* '''Learning''' which is the way the optimized weight values are found.
 
 = Notation =
 
