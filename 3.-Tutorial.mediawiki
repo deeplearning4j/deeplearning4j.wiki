@@ -8,7 +8,7 @@ Most of the time, we will be having a number of elements common to any learning 
 
 * '''Objective''', which is the outcome we expect to get from the model, like ''segmentation'', ''prediction'', etc. It is tightly related with the ''cost function'' or ''error function'' that we want to optimize.
 * '''Model''', or also understood as the overall algorithmic/mathematical ''approach'' that we code.
-* '''Learning''' which is the way the optimized weight values are found.
+* '''Learning''', which is the way the optimized weight values are found.
 
 = Notation =
 
