@@ -68,7 +68,7 @@ The beauty of the above non-linear transformation is that, defining the ''logit'
 
 The problem then transforms into:
 
-<math>\widetilde{P} = X*\beta</math>
+<math>\widehat{\widetilde{P}} = X*\beta</math>
 
 Which looks like a linear regressor.
 
