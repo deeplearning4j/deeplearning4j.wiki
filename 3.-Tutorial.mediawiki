@@ -34,10 +34,10 @@ Our ''model'' will consist of a learned function <math>f(\cdot)</math> that will
 <math>\widehat{Y} = f(X)</math>
 
 If necessary, we can specify what we give our model to eat:
-* <math>X_{train}</math> for the ''training set'',
-* <math>X_{test}</math> for the ''test set'', or
-* <math>X_{unseen}</math> for any unseen ''example'' that is not contained in either the ''training'' or the ''testing'' sets.
-Their dimension will also have the corresponding ''train'', ''test'' or ''unseen'' subindices, like <math>M_{train}</math>. However, <math>X_m</math> will refer to a general-case ''1-rowed'' example, where it is not specified which set it came from.
+* <math>X^{train}</math> for the ''training set'',
+* <math>X^{test}</math> for the ''test set'', or
+* <math>X^{unseen}</math> for any unseen ''example'' that is not contained in either the ''training'' or the ''testing'' sets.
+Their dimension will also have the corresponding ''train'', ''test'' or ''unseen'' superindices, like <math>M^{train}</math>. However, <math>X_m</math> will refer to a general-case ''1-rowed'' example, where it is not specified which set it came from.
 
 We will express by <math>(X|Y)</math> the matrix built with both <math>X</math> and <math>Y</math> next to each other, resulting in a matrix of <math>M</math> ''rows'' and <math>N+O</math> ''columns''.
 
