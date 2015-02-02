@@ -1,6 +1,12 @@
-We want to '''classify''' an ''event'' , ''example'' or ''object'' when, given its characteristics, we want to know which ''class'' it belongs to. Most of the time, we are also happy to know the estimated probability of this ''example'' belonging to all of the ''classes'', which gives us more information about the uncertainty of the classifier. We will typically pick the most likely result (with higher probability) and set a boundary to say 'the model doesn't know'.
+A '''classifier''' tells us what ''class'' an ''event'' or ''example'' belongs to. Most of the time, we are also happy to know the estimated confidence of this ''example'' belonging to all of the ''classes'', which gives us more information about the uncertainty of the classifier. This is why a ''classifier'' can be seen as a ''regressor'' where the error function <math>/epsilon</math> is computed differently.
 
-These classifiers are commonly used in Deep Learning as the final step of an ''unsupervised'' learning algorithm, as to 'agree' on what is what, sort of 'agreeing' to speak the same language. This last step will thus be ''supervised''.
+A '''binary classifier''' will thus normally consist of a scalar output <math>\widehat{Y}_m</math> expressing the confidence of that particular ''example'' <math>X_m</math> belonging to the class <math>m</math>. Values above the ''boundary threshold'' <math>\alpha_m</math> will be considered to belong to class <math>m</math>, and those below will be considered ''not'' to belong to class <math>m</math>. The typical ''boundary threshold'' <math>\alpha_m</math> chosen is 0, which simplifies things because:
+* Class belonging will be observed by <math>sign(\widehat{Y}_m)</math>.
+* Confidence value can be seen as <math>abs(\widehat{Y}_m)</math>.
+
+An '''o-classes classifier''' can be built out of '''o-binary classifiers''' by making a ''winner-takes-all'' among all the 'o' opinions. Therefore, we will be mainly talking about ''binary classifiers'' from here on.
+
+The following classifiers are commonly used in Deep Learning as the final step of an ''unsupervised'' learning algorithm, as to 'agree' on what is what, sort of 'agreeing' to speak the same language. This last step is thus ''supervised''.
 
 = Nearest Neighbor Classifier (NN) =
 
