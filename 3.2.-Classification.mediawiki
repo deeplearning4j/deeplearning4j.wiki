@@ -67,10 +67,15 @@ Let's define our hyperplane 'i' by every <math>X_{i}^{\mathbb{R}(1,n)}</math> th
 
 Being <math>\beta^{\mathbb{R}(n,1)}</math> and <math>\alpha^{\mathbb{R}}</math>.
 
-Then we can also define the boundary limit of 'the margin' area by the twin parallel hyperplanes 'i1' and 'i2':
+Then we can also define the boundary limit of 'the margin' area by the twin parallel hyperplanes 'j' and 'k':
 
-* <math>X_{i1} \cdot \beta - \alpha \geq 1</math>
-* <math>X_{i2} \cdot \beta - \alpha \leq -1</math>
+* <math>X_{j} \cdot \beta - \alpha = 1</math>
+* <math>X_{k} \cdot \beta - \alpha = -1</math>
+
+Which define two hyperspace sub-regions:
+
+* <math>X_{j} \cdot \beta - \alpha \geq 1</math>
+* <math>X_{k} \cdot \beta - \alpha \leq -1</math>
 
 Our objective will be to maximize its distance <math>(\frac{2}{||\beta||})</math> by minimizing <math>||\beta||</math> as much as possible while at the same time keeping all the examples out of this region. The ''examples'' <math>X_i</math> or ''vectors'' that will be touching these hyperplanes are called ''Support Vectors'', which will be the ones responsible to determine the optimal boundary.
 
