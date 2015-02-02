@@ -62,13 +62,13 @@ This can be seen a non-linear function <math>f(\cdot)</math> applied on top of t
 
 <math>\widehat{P} \equiv \widehat{Y} = f(X*\beta)=\frac{1}{1+e^{-X*\beta}} \Rightarrow ln(\frac{\widehat{P}}{1-\widehat{P}})=X*\beta</math>
 
-The beauty of the above non-linear transformation is that, defining the ''logit'' <math>\widetilde{P}</math> as:
+The beauty of the above non-linear transformation is that, defining the ''logit'' <math>L</math> as:
 
-<math>\widetilde{P} \equiv ln(\frac{P}{1-P})</math>
+<math>L \equiv ln(\frac{P}{1-P})</math>
 
 The problem then transforms into:
 
-<math>\widehat{\widetilde{P}} = X*\beta</math>
+<math>\widehat{L} = X*\beta</math>
 
 Which looks like a linear regressor.
 
@@ -76,7 +76,7 @@ Which looks like a linear regressor.
 
 Therefore, the learning will be performed as the linear model:
 
-<math>\beta = (X^TX)^{-1}X^T\widetilde{P}</math>
+<math>\beta = (X^TX)^{-1}X^TL</math>
 
 If the same trick <math>\widetilde{X}=(1|X)</math> is performed, the model will adjust for shifting the sigmoid function right and left as well as adjusting its transition abruptness.
 
