@@ -62,15 +62,17 @@ This can be seen a non-linear function <math>f(\cdot)</math> applied on top of t
 
 <math>\widehat{P} \equiv \widehat{Y} = f(X*\beta)=\frac{1}{1+e^{-X*\beta}} \Rightarrow ln(\frac{\widehat{P}}{1-\widehat{P}})=X*\beta</math>
 
-== Learning ==
-
-The beauty of the above mathematical transformation is that, making the following transformation:
+The beauty of the above non-linear transformation is that, defining the ''logit'' <math>\widetilde{P}</math> as:
 
 <math>\widetilde{P} \equiv ln(\frac{P}{1-P})</math>
 
 The problem then transforms into:
 
 <math>\widetilde{P} = X*\beta</math>
+
+Which looks like a linear regressor.
+
+== Learning ==
 
 Therefore, the learning will be performed as the linear model:
 
