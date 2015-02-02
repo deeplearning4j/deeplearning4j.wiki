@@ -1,13 +1,12 @@
-A '''classifier''' tells us what ''class'' an ''event'' or ''example'' belongs to. Most of the time, we are also happy to know the estimated confidence of this ''example'' belonging to all of the ''classes'', which gives us more information about the uncertainty of the classifier. This is why a ''classifier'' can be seen as a ''regressor'' where the error function <math>\epsilon</math> is computed differently.
+A '''classifier''' tells us what ''class'' an ''event'' or ''example'' belongs to. In the general case, thus, we will consider <math>Y ^{\mathbb{R}(N,1)}</math> where the classifier can take <math>O</math> different categorical values, either numeric or alphanumeric tags.
 
-A '''binary classifier''' will thus normally consist of a scalar output <math>\widehat{Y}_m</math> expressing the confidence of that particular ''example'' <math>X_m</math> belonging to the class <math>m</math>. Values above the ''boundary threshold'' <math>\alpha_m</math> will be considered to belong to class <math>m</math>, and those below will be considered ''not'' to belong to class <math>m</math>. The typical ''boundary threshold'' <math>\alpha_m</math> chosen is 0, which simplifies things because:
+However, we normally prefer to additionally know the estimated confidence of this ''example'' belonging to all of the ''classes'', which gives us more information about the uncertainty of the classifier. This is why a ''classifier'' can be seen as a ''regressor'' where the error function <math>\epsilon</math> is computed differently (see the Evaluation Metrics section).
+
+A '''binary classifier''' can thus consist of a scalar output <math>\widehat{Y}_m</math> expressing the confidence of that particular ''example'' <math>X_m</math> belonging to the class <math>m</math>. Values above the ''boundary threshold'' <math>\alpha_m</math> will be considered belonging to class <math>m</math>, and those below will be considered ''not'' to belong to class <math>m</math>. The typical ''boundary threshold'' <math>\alpha_m</math> chosen is 0, which simplifies things because:
 * Class belonging will be observed by <math>sign(\widehat{Y}_m)</math>.
 * Confidence value can be seen as <math>abs(\widehat{Y}_m)</math>.
 
-In this case (where <math>\alpha_m = 0</math>), the supervised output <math>Y_{mn}</math> will typically take values <math>\left \{  -1,1\right \}</math>.
-
-
-An '''o-classes classifier''' can be built out of ''' 'o' binary classifiers''' by making a ''winner-takes-all'' among all the 'o' opinions. Therefore, we will be mainly talking about ''binary classifiers'' from here on.
+In such a case (where <math>\alpha_m = 0</math>), the supervised output <math>Y_{mn}</math> will typically take values <math>\left \{  -1,1\right \}</math>, and we will consider <math>Y ^{\mathbb{R}(N,O)}</math> instead. An '''o-classes classifier''' can be built out of ''' 'o' binary classifiers''' by making a ''winner-takes-all'' among all the 'o' opinions.
 
 The following classifiers are commonly used in Deep Learning as the final step of an ''unsupervised'' learning algorithm, as to 'agree' on what is what, sort of 'agreeing' to speak the same language. This last step is thus ''supervised''.
 
@@ -17,19 +16,19 @@ Given a new example <math>X_i^{unseen}</math>, the general concept behind this m
 
 [[http://upload.wikimedia.org/wikipedia/commons/e/e9/Map1NNReducedDataSet.png|caption]]
 
-== Data ==
-
-The input variables are scalars and the output space is categorical.
-
 == Objective ==
 
-In order to find the nearest ''example'' we want to minimize the distance between the new example <math>\overset{\star }{X}^{\mathbb{R}(1,n)}</math> and the <math>i^{th}</math> ''example'' <math>X_{i,n}</math>:
+This classifier is categorical, can have several classes, and gives no information about confidence.
 
-<math>\epsilon = dist(\overset{\star }{X}-X_{i,:}) = ||\overset{\star }{X}-X_{i,:}|| = \overset{\star }{X}\cdot X_{i,:}^T</math>
+<math>Y ^{\mathbb{R}(N,1)}</math> taking <math>O</math> different categorical values.
+
+In order to find the nearest ''example'' we want to minimize the distance <math>dist(\cdot)</math> between the new example <math>X_{i}^{\mathbb{R}(1,n)}</math> and the <math>m^{th}</math> ''training example'' <math>X_{m}^{train}</math>:
+
+<math>\epsilon = dist(X_{i}^{unseen},X_{m}^{train}) = ||X_{i}^{unseen},X_{m}^{train}||</math>
 
 == Model and Learning ==
 
-We will have to search within the ''training'' set, so with a big database we will have to play it smart so it does not take forever, which might be <math>O(m*n)</math> for an exhaustive case.
+We will have to search within the ''training'' set, so with a big database we will have to play it smart so it does not take forever, which might be <math>O(m*n)</math> for an exhaustive search.
 
 There are methods to reduce the 'n' dimension of the examples. We call them [[3.3.-Dimensionality-Reduction|Dimensionality Reduction]] algorithms.
 
@@ -39,9 +38,11 @@ If, however, we don't want to sacrifice the number of examples, we can use a tre
 
 == Discussion ==
 
-The 1-Nearest Neighbor Classifier Classifier (1-NN or simply NN Classifier) is not very robust to noise, which can be seen as outlayers. In order to have a classifier that generalizes a bit more, we can take not 1 but 'k' nearest neighbors to perform our decision, thus ignoring misplaced ''examples''.
+The 1-Nearest Neighbor Classifier Classifier (1-NN or simply NN Classifier) is not very robust to noise, which can be seen as outlayers. In order to have a classifier that generalizes a bit more, we can take not 1 but 'k' nearest neighbors and perform a ''majority-vote'', thus being able to ignore isolated misplaced ''examples''.
 
-The k-Nearest Neighbor classifier (k-NN), in turn, has the problem of not being robust to [http://en.wikipedia.org/wiki/Skewness skewed] distributed classes. When facing this problem, it is common to assign weights to every 'k' neighbor. These weights can be pre-assigned or dependent on the actual distance.
+The k-Nearest Neighbor classifier (k-NN), in turn, has the problem of not being robust to [http://en.wikipedia.org/wiki/Skewness skewed] distributed classes. When facing this problem, it is common to assign weights to every 'k' neighbor. These weights can be pre-assigned or dependent on the actual data, like the distance to each 'k' neighbor.
+
+Despite of these improvements, a Nearest-Neighbor Classifier is very dependent on the ''training'' set, and whenever it does not represent well the problem's distribution (like having too little training examples), it will perform poorly.
 
 == Further reading ==
 
