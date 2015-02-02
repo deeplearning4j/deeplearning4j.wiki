@@ -22,7 +22,7 @@ Most of the time, we will be having a number of elements common to any learning 
 = Notation =
 
 In general:
-* Upper case letters like <math>X</math> are arrays (except dimension M, N, O)
+* Upper case letters like <math>X</math> are arrays (except array dimensions <math>M</math>, <math>N</math>, <math>O</math>)
 * Lower case letters like <math>m</math> or <math>i</math> are a scalars
 * The parameters to learn will be Greek letters like <math>\alpha</math> or <math>\beta</math>, which will normally also be an array.
 
