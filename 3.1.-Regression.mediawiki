@@ -60,18 +60,15 @@ Again, like the linear model, we want to predict the outcome of the observed phe
 
 This can be seen a non-linear function <math>f(\cdot)</math> applied on top of the previously discussed linear model, in particular a sigmoid function:
 
-<math>\widehat{P} \equiv Y = f(X*\beta)=\frac{1}{1+e^{-X*\beta}} \Rightarrow ln(\frac{\widehat{P}}{1-\widehat{P}})=X*\beta</math>
-
-Where:
-* <math>X^{\mathbb{R}(m,n)}</math>
-* <math>\widehat{P}^{\mathbb{R}(m,o)}</math>
-* <math>\beta_o^{\mathbb{R}(n,o)}</math>
+<math>\widehat{P} \equiv \widehat{Y} = f(X*\beta)=\frac{1}{1+e^{-X*\beta}} \Rightarrow ln(\frac{\widehat{P}}{1-\widehat{P}})=X*\beta</math>
 
 == Learning ==
 
-The beauty of the above mathematical transformation is that the model is the exact same as the linear model once we apply the non-linearity:
+The beauty of the above mathematical transformation is that, the equivalence can also be expressed as:
 
 <math>\widetilde{P}=ln(\frac{P}{1-P})</math>
+
+Which is pretty similar to the linear model, and will let us use the same algorithm for learning with a few extra steps.
 
 Therefore, the learning will be performed as the linear model:
 
