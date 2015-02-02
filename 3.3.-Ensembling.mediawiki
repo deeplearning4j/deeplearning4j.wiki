@@ -1,4 +1,4 @@
-'''Ensembling'' algorithms are not ''classifiers'' but rather a smart way of using a bunch of ''classifiers'' that use other techniques. Ideally, we will feel the power of ''ensembling'' when choosing very very simple ''classifiers''.
+'''Ensembling''' algorithms are not ''classifiers'' but rather a smart way of using a bunch of ''classifiers'' that use other techniques. Ideally, we will feel the power of ''ensembling'' when choosing very very simple ''classifiers''.
 
 = Bagging or Bootstrap Aggregating =
 
