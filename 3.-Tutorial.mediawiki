@@ -44,7 +44,7 @@ We will express by <math>(X|Y)</math> the matrix built with both <math>X</math> 
 An array <math>X</math> can also be expressed as <math>X ^{\mathbb{R}(M,N)}</math>, since it is a 2D <math>M</math> by <math>N</math> array, which will be useful for describing multi-dimensional arrays.
 
 If we want to refer to a specific element of an array:
-* <math>X_{m,n}</math> refers to the <math>m^{th}</math> ''row'' and <math>n^{th}</math> ''column''.
+* <math>X_{m,n}</math> refers to the <math>m^{th}</math> ''row'' and <math>n^{th}</math> ''column'' of <math>X</math>.
 * <math>X_m</math> will refer to the <math>m^{th}</math> ''row'' of <math>X</math>,
 * whereas <math>X_n</math> will refer to the <math>n^{th}</math> ''column''.
 
