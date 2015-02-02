@@ -93,7 +93,7 @@ The exact formulation of the optimization procedure goes beyond the objective of
 
 == Discussion ==
 
-Being the separator a hyperplane, it can be the case that the data is non-separable, which could  be caused by a mislabeled ''example''. In this case it is common to use the [http://en.wikipedia.org/wiki/Kernel_method kernel trick] to add non-linearities. One would normally try the most general-purpose non-linearities and pick the most performant classifier.
+Being the separator a hyperplane, it can be the case that the data is non-separable, which could  be caused by a mislabeled ''example''. In this case it is common to use the [http://en.wikipedia.org/wiki/Kernel_method kernel trick] to export the problem to a higher-dimension space (hopefully separable) add then applying non-linearities. One would normally try the most general-purpose non-linearities and pick the most performant classifier.
 
 Taking advantage of the fact that the algorithm does not converge if there are ''outliers'', it can precisely be used to detect the presence of ''outliers''.
 
