@@ -110,7 +110,7 @@ We are dealing with categorical segmentation, and there is no specific restricti
 
 == Objective ==
 
-We want to create a binary decision tree (not necessarily balanced) that we will traverse in a depth-first path until we find a leaf. The leafs will tell us what class the system assigns to a new example <math>\overset{\star }{X}</math>.
+We want to create a binary decision tree (not necessarily balanced) that we will traverse in a depth-first path until we find a leaf. The leafs will tell us what class the system assigns to a new example <math>X_{m}^{unseen}</math>.
 
 In general, we want to be able to classify the training set correctly, and we expect the system to have some (normally little though) generalization ability.
 
@@ -118,7 +118,7 @@ In general, we want to be able to classify the training set correctly, and we ex
 
 The creation of the tree is an iterative process. Every step, a specific weak classifier is chosen from the available fauna, linked to the node, and then the process is repeated for its child. The particularity of these weak classifiers is that they chop the input hyperspace in two regions, and every node's child is assigned to deal with only its assigned subregion, therefore only having visibility of the training examples within that subregion.
 
-As the [https://www.youtube.com/watch?v=3kYujfDgmNk example] in the image above tries to depict, every classifier divides the space in two regions by asking if one particular dimension of the input vector <math>\overset{\star }{X}_j</math> satisfies an inequality. Other kinds of decision-making questions could be asked while dealing with categorical segmentations.
+As the [https://www.youtube.com/watch?v=3kYujfDgmNk example] in the image above tries to depict, every classifier divides the space in two regions by asking if one particular dimension of the input vector <math>X_{m}^{unseen}</math> satisfies an inequality. Other kinds of decision-making questions could be asked while dealing with categorical segmentations.
 
 '''0. Initialization'''
 
@@ -126,7 +126,7 @@ Let's define:
 
 <math>h_j(\cdot)</math> as the family of dummy classifiers (which can be updated every iteration)
 
-<math>S_t</math> as the subspace of <math>X_i</math> assigned to each node
+<math>S_t</math> as the subspace of <math>X_m</math> assigned to each node
 
 We will initialize <math>S_0 = \mathbb{R}^n</math>
 
@@ -136,7 +136,7 @@ For every weak classifier <math>h_j(\cdot)</math>, we create two histograms refl
 
 '''2. Choosing the best weak classifier'''
 
-We then calculate how much information each classifier provides by using the [http://en.wikipedia.org/wiki/Information_theory Information Theory] on both histograms, and combining its result. We ideally want to make a weighted average so that the tree grows wide by using, for example, the proportion of training examples. We will then take the most performant dummy classifier <math>h_t(\cdot)</math>.
+We then calculate how much information each classifier provides by using the [http://en.wikipedia.org/wiki/Information_theory Information Theory] on both histograms, and combining its result. We ideally want to make a weighted average of the information of both histograms so that the tree grows wide. We can use, for example, the proportion of training examples present in each segmentation. We will then take the most performant dummy classifier <math>h_t(\cdot)</math>.
 
 '''3. Splitting the space in two'''
 
