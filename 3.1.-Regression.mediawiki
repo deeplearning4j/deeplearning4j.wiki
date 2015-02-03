@@ -14,7 +14,7 @@ In the one-dimensional case <math>N=1</math> and <math>O=1</math>, we can also i
 
 It can be expressed in mathematical terms by:
 
-<math>\widehat{Y} =  X * \beta</math>
+<math>\widehat{Y} =  X \cdot \beta</math>
 
 In order to take into account non-centered normal distributions (which is one of the assumptions in the model), we could remove the mean from every column <math>X_n</math> and <math>Y_o</math>, which are <math>N+O</math> ''stochastic variables'', and then add their mean back at the end.
 
