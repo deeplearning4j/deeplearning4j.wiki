@@ -12,7 +12,7 @@ We will sample the training set of 'M' examples in 'Q' different ways, creating 
 
 == Model and Learning ==
 
-The typical way to do it is to sample the given ''training set'' with replacement up to the same number 'M' of samples. For big ''training sets'', every of the 'Q' subsets is estimated to contain around 63% of unique ''examples''.
+The typical way to do it is to randomly sample the given ''training set'' with replacement up to the same number 'M' of samples. For big ''training sets'', every of the 'Q' subsets is estimated to contain around 63% of unique ''examples''.
 
 For ''regressors'', the different outputs can be directly averaged, whereas for ''classifiers'' it is common to take a majority vote.
 
