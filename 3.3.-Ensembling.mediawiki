@@ -33,11 +33,11 @@ It is quite simple to implement ''bagging'', but the complexity of the algorithm
 
 == Objective ==
 
-We are aggregating 'Q' binary classifiers thus:
+At any given time T, we are aggregating 'T' binary classifiers <math>h_t(\cdot)</math>, and will obtain a new binary classifier with confidence values.
 
-<math>Y^{\mathbb{R}(N,1)}</math> taking 'O' different categorical values, fore every 'q'.
+<math>\widehat{Y}^{\mathbb{R}(N,O)}</math> taking values <math>\left \{  -1,1\right \}</math>.
 
-The main concept of '''AdaBoost''' is to choose a few dumb classifiers from a family <math>h_t(\cdot)</math>, and create a weighted average voting. Each classifier will output a numerical value the sign of which will determine the class, and its magnitude will represent the certitude of such classification.
+The main concept of '''AdaBoost''' is to choose 'T' dummy classifiers from a family <math>h_t(\cdot)</math>, and create a weighted average voting. Each classifier will output a numerical value the sign of which will determine the class, and its magnitude will represent the certitude of such classification.
 
 == Model ==
 
