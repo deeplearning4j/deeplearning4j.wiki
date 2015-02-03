@@ -104,10 +104,6 @@ Like ''Boosting'', '''Random Forests''' also bring together very dummy classifie
 
 [[https://i.imgur.com/JgEW3dl.png|caption]]
 
-== Data ==
-
-We are dealing with categorical segmentation, and there is no specific restriction in the way the ''classes'' are expressed or the number of classes per output 'o'.
-
 == Objective ==
 
 We want to create a binary decision tree (not necessarily balanced) that we will traverse in a depth-first path until we find a leaf. The leafs will tell us what class the system assigns to a new example <math>X_{m}^{unseen}</math>.
