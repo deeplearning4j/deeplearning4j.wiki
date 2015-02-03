@@ -20,6 +20,8 @@ For ''regressors'', the different outputs can be directly averaged, whereas for 
 
 It is quite simple to implement ''bagging'', but the complexity of the algorithm increases with 'Q'.
 
+Bagging uses the same algorithm and trains it in 'Q' different ways, which generally reduces overfitting while allowing for good generalization. However, ''bagging'' is not expected to have a leap of performance. Like ''hedge funds'', it is important to know the ''skewness'' or ''type of mistakes'' every single classifier makes, and create a more ''diversified ensemble''. Some more elaborate and performant techniques even make a step forward and do weighted averages.
+
 == Further reading ==
 
 * [http://en.wikipedia.org/wiki/Bootstrap_aggregating Bootstrap Aggregating - Wikipedia]
