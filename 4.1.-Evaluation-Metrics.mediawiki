@@ -17,8 +17,8 @@ Our '''objective''' is to compare the relationship between the predicted classes
 In a nutshell:
 * TP + TN (or <math>T</math>) are the correctly or ''truly'' classified examples
 * FP + FN (or <math>F</math>) are the mistakes or ''falsely'' classified examples
-* TP + FP (or <math>\widehat{P}</math>) are the examples that have been labeled as ''positive''
-* TN + FN (or <math>\widehat{N}</math>) are the examples that have been labeled as ''negative''
+* TP + FP (or <math>\widehat{P}</math>) are the examples that have been predicted as ''positive'' by the model
+* TN + FN (or <math>\widehat{N}</math>) are the examples that have been predicted as ''negative'' by the model
 * TP + FN (or <math>P</math>) are the ''positive'' examples
 * FP + TN (or <math>N</math>) are the ''negative'' examples
 
