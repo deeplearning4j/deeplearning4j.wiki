@@ -8,7 +8,7 @@ This is the simplest way of combining classifiers. It determines different ways 
 
 == Objective ==
 
-We will sample the training set of 'M' examples in 'Q' different ways, creating 'Q' different training sets <math>overset{q}{X}</math>.
+We will sample the training set of 'M' examples in 'Q' different ways, creating 'Q' different training sets <math>\overset{q}{X}</math>.
 
 == Model and Learning ==
 
