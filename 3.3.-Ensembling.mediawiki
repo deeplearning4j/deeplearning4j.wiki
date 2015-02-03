@@ -1,28 +1,24 @@
-'''Ensembling''' algorithms are not ''classifiers'' but rather a smart way of using a bunch of ''classifiers'' that use other techniques. Ideally, we will feel the power of ''ensembling'' when choosing very very simple ''classifiers''.
+'''Ensembling''' algorithms are a smart way of putting a bunch of ''classifiers'' together and creating one ''ensemble'' that performs better. Ideally, we will feel the power of ''ensembling'' when choosing very very dummy individual ''classifiers''.
 
 = Bagging or Bootstrap Aggregating =
 
-This is the simplest way of combining classifiers. It determines different ways to create 'q' different training sets that are used to train 'q' ''classifiers'' or ''regressors'', which are finally averaged. This particular technique generally improves the ''overfitting'' that the individual ''classifiers'' or ''regressors'' might have.
+This is the simplest way of combining classifiers. It determines different ways to create 'Q' different training sets that are used to train 'Q' ''classifiers'' or ''regressors'', which are finally averaged. This particular technique generally improves the ''overfitting'' that the individual ''classifiers'' or ''regressors'' might have.
 
 [[http://images.scholarpedia.org/w/images/8/82/Combining_classifiers2.jpg|caption]]
 
-== Data ==
-
-It will depend on the individual ''classifiers'' or ''regressors'' we are averaging, and could contain a heterogeneous 'bag' of algorithms.
-
 == Objective ==
 
-We will sample the training set of 'm' examples and will create 'q' new and different training sets <math>\widetilde{X}</math>
+We will sample the training set of 'M' examples in 'Q' different ways, creating 'Q' different training sets <math>overset{q}{X}</math>.
 
 == Model and Learning ==
 
-The typical way to do it is to sample the given ''training set'' with replacement up to the same number 'm' of samples. For big ''training sets'', every of the 'q' subsets is estimated to contain around 63% of unique ''examples''.
+The typical way to do it is to sample the given ''training set'' with replacement up to the same number 'M' of samples. For big ''training sets'', every of the 'Q' subsets is estimated to contain around 63% of unique ''examples''.
 
-For ''regressors'' the different outputs can be directly averaged, whereas for ''classifiers'' it is common to take a majority vote.
+For ''regressors'', the different outputs can be directly averaged, whereas for ''classifiers'' it is common to take a majority vote.
 
 == Discussion ==
 
-It is quite simple to implement ''bagging'', but the complexity of the algorithm increases with 'q'.
+It is quite simple to implement ''bagging'', but the complexity of the algorithm increases with 'Q'.
 
 == Further reading ==
 
@@ -35,19 +31,19 @@ It is quite simple to implement ''bagging'', but the complexity of the algorithm
 
 [[https://alliance.seas.upenn.edu/~cis520/wiki/uploads/Lectures/boosting_final.png|caption]]
 
-== Data ==
-
-For ''classification'', input <math>X</math> must be numeric and outputs <math>Y</math> categorical, although the way we prefer to express the category (only one) is by acquiring the value 1 if it belongs to the class or -1 if it doesn't.
-
 == Objective ==
 
-The main concept of '''AdaBoost''' is to choose a few dumb classifiers from a family <math>h_i(\cdot)</math>, and create a weighted average voting. Each classifier will output a numerical value the sign of which will determine the class, and its magnitude will represent the certitude of such classification.
+We are aggregating 'Q' binary classifiers thus:
+
+<math>Y^{\mathbb{R}(N,1)}</math> taking 'O' different categorical values, fore every 'q'.
+
+The main concept of '''AdaBoost''' is to choose a few dumb classifiers from a family <math>h_t(\cdot)</math>, and create a weighted average voting. Each classifier will output a numerical value the sign of which will determine the class, and its magnitude will represent the certitude of such classification.
 
 == Model ==
 
-The final linear combination of ''weak classifiers'' will look like this:
+At any given time 'T', the linear combination of ''weak classifiers'' will look like this:
 
-<math>\widehat{Y_i} = sign(H_T(X_i)) = sign(\underset{t<T}{\sum }\beta_t \cdot h_t(X_i)) </math>
+<math>\widehat{Y_T} = sign(H_T(X^{train})) = sign(\sum_{t<T} \beta_t \cdot h_t(X)) </math>
 
 The trick will be to choose which <math>h_j(\cdot)</math> dummy classifiers to pick (and in which order) and how to come up with the optimal weights <math>\beta_t</math> to combine them.
 
