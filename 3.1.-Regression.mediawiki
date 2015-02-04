@@ -1,4 +1,4 @@
-By '''regression''' we understand the desire of predicting or anticipating the outcome of a situation we have observed a number of times in the past (<math>M_{train}+M_{test}</math>). It can be used in a number of cases including time series prediction. The Machine Learning algorithms presented in this section are somewhat simple to implement and generally not very performant. Software packages like Microsoft Excel support the linear regressor model.
+By '''regression''' we understand the desire of predicting/anticipating the outcome of a situation/episode/example we have observed a number of times in the past (<math>M_{train}+M_{test}</math>). It can be used in a number of cases including time series prediction. The Machine Learning algorithms presented in this section are somewhat simple to implement and generally not very performant. Software packages like Microsoft Excel support the linear regressor model.
 
 = Linear Regression =
 
