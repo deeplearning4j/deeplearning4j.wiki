@@ -35,6 +35,10 @@ In a nutshell, the '''straight-forward''' learning equation is:
 === Extensions ===
 
 <span style="color:#1A9900"> One of the </span>
+
+<span style="color:#FF0000"> This text will be red </span>
+
+
 In order to take into account non-centered normal distributions (which is one of the assumptions in the model), we could remove the mean from every column <math>X_n</math> and <math>Y_o</math>, which are <math>N+O</math> ''stochastic variables'', and then add their mean back at the end.
 
 Alternatively, it is normally simpler to just create a new <math>\widetilde{X}=(1|X)</math>, being <math>1^{\mathbb{R}(m,1)}</math> a ''column'' vector full of ones.
