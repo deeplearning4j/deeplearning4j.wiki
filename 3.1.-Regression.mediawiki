@@ -30,7 +30,7 @@ In a nutshell, the '''straight-forward''' learning equation is:
 
 == Discussion ==
 
-===  <span style="color:#1A9900"> Advantages </span> ===
+<span style="color:#1A9900">===   Advantages  ===</span>
 
 === Extensions ===
 
