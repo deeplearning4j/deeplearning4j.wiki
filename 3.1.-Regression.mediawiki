@@ -38,6 +38,7 @@ In a nutshell, the '''straight-forward''' learning equation is:
 
 <span style="color:#FF0000"> This text will be red </span>
 
+<span style="color:red">red</span>
 
 In order to take into account non-centered normal distributions (which is one of the assumptions in the model), we could remove the mean from every column <math>X_n</math> and <math>Y_o</math>, which are <math>N+O</math> ''stochastic variables'', and then add their mean back at the end.
 
