@@ -8,23 +8,19 @@ By '''regression''' we understand the desire of predicting/anticipating the outc
 
 We want to be able to predict ''unseen'' values we don't know the outcome of <math>\widehat{Y}_{unseen}</math>, given some new examples <math>X_{unseen}</math>.
 
-In the one-dimensional case <math>N=1</math> and <math>O=1</math>, we can also interpret the scalar <math>\beta</math> and say if there is any positive/negative correlation between the input <math>X</math> and the output <math>Y</math>, by observing <math>\beta</math>`s sign.
-
 == Model ==
 
 It can be expressed in mathematical terms by:
 
 <math>\widehat{Y} =  X \cdot \beta</math>
 
-In order to take into account non-centered normal distributions (which is one of the assumptions in the model), we could remove the mean from every column <math>X_n</math> and <math>Y_o</math>, which are <math>N+O</math> ''stochastic variables'', and then add their mean back at the end.
-
-Alternatively, it is normally simpler to just create a new <math>\widetilde{X}=(1|X)</math>, being <math>1^{\mathbb{R}(m,1)}</math> a ''column'' vector full of ones.
+The simple case where every example <math>X</math> has only one ''dimension'' (<math>N=1</math>) and the output <math>Y</math> has one single regressor (<math>O=1</math>) is illustrated in the image above.
 
 == Learning ==
 
 There is a number of different methods to learn the ''weights'' out there. The simplest one is the '''Least Squares''' method (LS). It minimizes the following ''error function'' <math>\epsilon</math>, which is the same as minimizing the ''average of the squared prediction error'' for every different ''regressor'' <math>o</math>:
 
-<math>\epsilon = \sum_{i=1}^m (\widehat{Y}_o-Y_o)^2</math>
+<math>\epsilon_o^2 = \sum_{i=1}^m (\widehat{Y}_o-Y_o)^2</math>
 
 where <math>(\cdot)^2</math> expresses the dot product.
 
@@ -34,6 +30,17 @@ In a nutshell, the '''straight-forward''' learning equation is:
 
 == Discussion ==
 
+===  <span style="color:#1A9900"> Advantages </span> ===
+
+=== Extensions ===
+
+One of the 
+In order to take into account non-centered normal distributions (which is one of the assumptions in the model), we could remove the mean from every column <math>X_n</math> and <math>Y_o</math>, which are <math>N+O</math> ''stochastic variables'', and then add their mean back at the end.
+
+Alternatively, it is normally simpler to just create a new <math>\widetilde{X}=(1|X)</math>, being <math>1^{\mathbb{R}(m,1)}</math> a ''column'' vector full of ones.
+
+=== Limitations ===
+In the one-dimensional case <math>N=1</math> and <math>O=1</math>, we can also interpret the scalar <math>\beta</math> and say if there is any positive/negative correlation between the input <math>X</math> and the output <math>Y</math>, by observing <math>\beta</math>`s sign.
 This model cuts the <math>X</math> hyperspace with a hyperplane, where all the 'dots' of every predictor 'o' are supposed to be close to, its distance from the hyperplane being an unpredictable noise. In the general case, expecting the output to be a ''linear combination'' of the input variables is quite a bad predictor. One of the strongest assumption of the model is that we are dealing with stochastic variables with normal distributions. The upside, however, its simplicity and guarantee of finding a result.
 
 A common practice for boosting its performance is to add extra columns to <math>X</math>, produced by making non-linear transformations of one or more of the previously existing variables. The output is will not be a linear combination of <math>X</math> anymore but a more intricate relationship. This leads on the one hand to a combinatory explosion of possibilities, and on the other hand to an even greater explosion of computational time requirements if we keep adding non-linear combinations. The rule of thumb is that unless we understand the nature of the input variables and the need of a specific non-linear normalization, the result of adding non-linearities only results in a waste of time.
