@@ -14,7 +14,7 @@ The following classifiers are commonly used in Deep Learning as the final step o
 
 Given a new example <math>X_i^{unseen}</math>, the general concept behind this method is to find, within the ''training set'', which ''example'' <math>X_m^{train}</math> is the closest, given a '''distance metric''' <math>dist(i,m)</math> (which is normally [http://en.wikipedia.org/wiki/Euclidean_distance Euclidean]), and return the ''class'' <math>c</math> this particular ''example'' <math>m</math> belongs to <math>\widehat{Y}_i^{unseen} = Y_m^{train}</math>.
 
-[[https://onlinecourses.science.psu.edu/stat557/sites/onlinecourses.science.psu.edu.stat557/files/lesson09/image_08.gif|caption]]
+[[https://onlinecourses.science.psu.edu/stat557/sites/onlinecourses.science.psu.edu.stat557/files/lesson09/image_08.gif|caption]] [[http://i.stack.imgur.com/CAaHg.png|caption]]
 
 == Objective ==
 
