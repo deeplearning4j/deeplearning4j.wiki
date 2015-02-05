@@ -1,8 +1,8 @@
-'''Ensembling''' algorithms are a smart way of putting a bunch of ''classifiers'' together and creating one ''ensemble'' that performs better. Ideally, we will feel the power of ''ensembling'' when choosing very very dummy individual ''classifiers''.
+'''Ensembling''' algorithms are smart ways of putting a bunch of ''classifiers'' together and creating one ''ensemble'' that performs better. Ideally, we will feel the power of ''ensembling'' when choosing very very dummy individual ''classifiers''.
 
 = Bagging or Bootstrap Aggregating =
 
-This is the simplest way of combining classifiers. It determines different ways to create 'Q' different training sets that are used to train 'Q' ''classifiers'' or ''regressors'', which are finally averaged. This particular technique generally improves the ''overfitting'' that the individual ''classifiers'' or ''regressors'' might have.
+This is the simplest way of combining classifiers. It determines different ways to create 'Q' different training sets that are used to train 'Q' ''classifiers'' or ''regressors'', the output of which is finally aggregated (normally with an average or a majority vote). This particular technique generally improves the [http://en.wikipedia.org/wiki/Overfitting overfitting] that the individual ''classifiers'' or ''regressors'' might have.
 
 [[http://images.scholarpedia.org/w/images/8/82/Combining_classifiers2.jpg|caption]]
 
