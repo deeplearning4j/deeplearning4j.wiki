@@ -83,7 +83,7 @@ Note: we will be using subindex 'i' to refer to ''training examples'' <math>X_i<
 
 == Learning ==
 
-AdaBoost "iteratively adds classifiers, each time reweighting the dataset to focus the next classifier on where the current set makes errors" ([https://alliance.seas.upenn.edu/~cis520/wiki/index.php?n=lectures.boosting UPenn]). The iteration will stop when we start overfitting ([http://en.wikipedia.org/wiki/Cross-validation_%28statistics%29 cross-validation]).
+AdaBoost "iteratively adds classifiers, each time reweighting the dataset to focus the next classifier on where the current set makes errors" [ [https://alliance.seas.upenn.edu/~cis520/wiki/index.php?n=lectures.boosting UPenn] ]. The iteration will stop when we start overfitting ([http://en.wikipedia.org/wiki/Cross-validation_%28statistics%29 cross-validation]).
 
 '''0. Initialization'''
 
