@@ -71,6 +71,7 @@ Expressions like <math>X_{m_1:m_2}</math> will select the sub-matrix delimited b
 # [[3.4.-Dimensionality-Reduction|Dimensionality Reduction]]
 #* Principal Component Analysis (PCA)
 #* Independent Component Analysis (ICA)
+#* Non-negative Matrix Factorization (NMF)
 #* Slow Feature Analysis (SFA)
 # [[3.5.-Convex-Solvers|Convex Solvers]]
 #* Gradient Descent
