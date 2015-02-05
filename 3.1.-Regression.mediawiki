@@ -48,6 +48,8 @@ A common practice when the model does not correctly predict the data, is to add 
 
 === Limitations ===
 
+As we can see in the example above, the model does not do a very good job at predicting one of the classes at these areas where we have no evidence of ambiguity. In other words, the model is prone to underfitting.
+
 This model cuts the <math>(X|Y)</math> hyperspace with a hyperplane, and all the 'dots' are supposed to fly close to its surface. The ''linear regressor'' expects the ''underlying model'' to also be a linear combination of the inputs. If it is, even if the observations have some added noise, the prediction is the most accurate possible, given the data available, as long as the noise has zero mean. This is however not the case in general.
 
 == Further reading ==
