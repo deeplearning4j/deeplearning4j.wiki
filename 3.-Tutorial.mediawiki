@@ -74,13 +74,16 @@ Expressions like <math>X_{m_1:m_2}</math> will select the sub-matrix delimited b
 # [[3.5.-Unsupervised-Learning|Unsupervised Learning]]
 #* k-Means Clustering
 #* Self-Organizing Map (SOM)
+#* A-priori Algorithm
+#* FP-Growth
 # [[3.6.-Dimensionality-Reduction|Dimensionality Reduction]]
 #* Principal Component Analysis (PCA)
+#* Singular Value Decomposition (SVD)
 #* Independent Component Analysis (ICA)
 #* Non-negative Matrix Factorization (NMF)
 #* Slow Feature Analysis (SFA)
 
-''' Performance '''
+''' Classifier Performance '''
 
 # [[4.1.-Evaluation-Metrics|Evaluation Metrics]]
 #* Confusion Matrix
