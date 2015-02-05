@@ -65,11 +65,11 @@ It is not expected to have a leap of performance.
 
 == Objective ==
 
-At any given time T, we are aggregating 'T' binary classifiers <math>h_t(\cdot)</math>, and will obtain a new binary classifier with confidence values.
+At any given time T, we are aggregating 'T' binary classifiers <math>h_t(\cdot)</math>, and will obtain a new binary classifier with confidence values, that we will then binarize with a sign(·) function.
 
 <math>\widehat{Y}^{\mathbb{R}(N,O)}</math> taking values <math>\left \{  -1,1\right \}</math>.
 
-The main concept of '''AdaBoost''' is to choose 'T' dummy classifiers from a family <math>h_t(\cdot)</math>, and create a weighted average voting. Each classifier will output a numerical value the sign of which will determine the class, and its magnitude will represent the certitude of such classification.
+The main concept of '''AdaBoost''' is to choose 'T' dummy classifiers from a family <math>h_t(\cdot)</math>, and create a weighted average voting. Each classifier will output a numerical value the sign of which will determine the class, and its magnitude will represent the certitude of such classification. The beauty of it is that we can create quite robust classifiers from very ''dummy'', very fast ones.
 
 == Model ==
 
