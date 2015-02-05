@@ -95,6 +95,8 @@ Therefore, the learning will be performed as a linear model, using T instead of 
 
 === Advantages ===
 
+In addition to the advantages described for the ''linear regressor'', a ''logistic regressor'' can be used as a ''binary classifier'', instead of a mere regressor.
+
 === Extensions ===
 
 We can apply the same extension as in the ''linear regressor''.
