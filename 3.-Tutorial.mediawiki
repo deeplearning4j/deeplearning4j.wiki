@@ -63,19 +63,22 @@ Expressions like <math>X_{m_1:m_2}</math> will select the sub-matrix delimited b
 # [[3.2.-Classification|Classification]] (categorical output)
 #* Nearest Neighbor Classifier (NN)
 #* Support Vector Machine Classifier (SVM)
-#* Self-Organizing Map (SOM) '''to-do'''
+#* Naïve Bayes Classifier
 # [[3.3.-Ensembling|Ensembling]]
 #* Boosting
 #* Bagging
 #* Random Forests
-# [[3.4.-Dimensionality-Reduction|Dimensionality Reduction]]
+# [[3.4.-Convex-Solvers|Convex Solvers]]
+#* Gradient Descent
+#* Genetic Algorithms
+# [[3.5.-Unsupervised-Learning|Unsupervised Learning]]
+#* k-Means Clustering
+#* Self-Organizing Map (SOM)
+# [[3.6.-Dimensionality-Reduction|Dimensionality Reduction]]
 #* Principal Component Analysis (PCA)
 #* Independent Component Analysis (ICA)
 #* Non-negative Matrix Factorization (NMF)
 #* Slow Feature Analysis (SFA)
-# [[3.5.-Convex-Solvers|Convex Solvers]]
-#* Gradient Descent
-#* Genetic Algorithms
 
 ''' Performance '''
 
