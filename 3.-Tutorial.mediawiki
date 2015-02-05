@@ -54,6 +54,7 @@ Expressions like <math>X_{m_1:m_2}</math> will select the sub-matrix delimited b
 
 = Outline =
 
+For a quick overview on the contents of this tutorial, check out this [https://drive.google.com/file/d/0B_yB2BkywZPUVFI0RjZ3bHRfajQ/view?usp=sharing PPT Presentation].
 '''Machine Learning Algorightms'''
 
 # [[3.1.-Regression|Regression]]
