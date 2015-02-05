@@ -117,7 +117,7 @@ Being the separator a hyperplane, it can be the case that the data is non-separa
 
 === Limitations ===
 
-The time needed to train the algorithm is <math>O(MN)</math>.
+The time needed to train the algorithm is <math>O(MN)</math> in the linear case, and <math>O(M^2 N) if we apply the ''kernel trick''</math>.
 
 == Further reading ==
 
