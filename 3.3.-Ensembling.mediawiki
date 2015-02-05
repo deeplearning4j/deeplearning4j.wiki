@@ -8,19 +8,35 @@ This is the simplest way of combining classifiers. It determines different ways 
 
 == Objective ==
 
-We will sample the training set of 'M' examples in 'Q' different ways, creating 'Q' different training sets <math>\overset{q}{X}</math>.
+We will sample the training set of 'M' examples in 'Q' different ways, creating 'Q' different training sets <math>\overset{q}{X}</math>. We will then feed every 'Q' training set to a different copy of whatever Machine Learning algorithm we are dealing with, and finally aggregate their result.
 
 == Model and Learning ==
 
 The typical way to do it is to randomly sample the given ''training set'' with replacement up to the same number 'M' of samples. For big ''training sets'', every of the 'Q' subsets is estimated to contain around 63% of unique ''examples''.
 
-For ''regressors'', the different outputs can be directly averaged, whereas for ''classifiers'' it is common to take a majority vote.
+For ''regressors'', the different outputs can be directly averaged, whereas for categorical ''classifiers'' it is common to take a majority vote.
 
 == Discussion ==
 
-It is quite simple to implement ''bagging'', but the complexity of the algorithm increases with 'Q'.
+=== Advantages ===
 
-Bagging uses the same algorithm and trains it in 'Q' different ways, which generally reduces overfitting while allowing for good generalization. However, ''bagging'' is not expected to have a leap of performance. Like ''hedge funds'', it is important to know the ''skewness'' or ''type of mistakes'' every single classifier makes, and create a more ''diversified ensemble''. Some more elaborate and performant techniques even make a step forward and do weighted averages.
+''Bootstrap sampling'' is quite simple to implement.
+
+It generally reduces ''overfitting''.
+
+It can be an alternative to ''cross-validation'', which is specially interesting if the dataset <math>X^{train}</math> is small, meaning 'M' is small.
+
+=== Extensions ===
+
+Like ''hedge funds'', it is important to know the relationship between the mistakes made by the different 'Q' classifiers. There are companies whose shares increase value when the economy expands, and others that perform better in moments of crisis, so to reduce the risk of investments, it is important to ''diversify'' wisely.
+
+Some extensions of ''bagging'', as we will see with AdaBoost, look into focusing in those examples that are commonly misclassified.
+
+=== Limitations ===
+
+The complexity of the algorithm increases with 'Q', i.e. <math>O(Q)</math>.
+
+It is not expected to have a leap of performance.
 
 == Further reading ==
 
