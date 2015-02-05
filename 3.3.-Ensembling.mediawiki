@@ -1,4 +1,4 @@
-'''Ensembling''' algorithms are smart ways of putting a bunch of ''classifiers'' together and creating one ''ensemble'' that performs better. Ideally, we will feel the power of ''ensembling'' when choosing very very dummy individual ''classifiers''.
+'''Ensembling''' algorithms are smart ways of putting a bunch of ''classifiers'' together and creating one ''hyperstructure'' that performs better. Ideally, we will feel the power of ''ensembling'' when choosing very very dummy individual ''classifiers''.
 
 = Bagging or Bootstrap Aggregating =
 
