@@ -46,7 +46,7 @@ Additionally, it does not need any time for training. Setting up a tree data str
 
 === Extensions ===
 
-The 1-Nearest Neighbor Classifier Classifier (1-NN or simply NN Classifier) is not very robust to noise, which can be seen as outlayers. In order to have a classifier that generalizes a bit more, we can take not 1 but 'k' nearest neighbors and perform a ''majority-vote'', thus being able to ignore isolated misplaced ''examples''.
+The 1-Nearest Neighbor Classifier Classifier (1-NN or simply NN Classifier) is not very robust to noise, which can be seen as outlayers. In order to have a classifier that generalizes a bit more, we can take not 1 but 'k' nearest neighbors and perform a ''majority-vote'', thus being able to ignore isolated misplaced ''examples'' out ''outliers''. In the above graphs, the left one corresponds to a 1-NN and the right one to a k-NN. We can see that the boundaries become smoother, tolerant to ''outliers''.
 
 The k-Nearest Neighbor classifier (k-NN), in turn, has the problem of not being robust to [http://en.wikipedia.org/wiki/Skewness skewed] distributed classes. When facing this problem, it is common to assign weights to every 'k' neighbor. These weights can be pre-defined or dependent on the actual data, like the distance to each 'k' neighbor.
 
