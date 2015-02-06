@@ -196,7 +196,7 @@ We want the ''entropy'' 'H' to decrease as much as possible when we jump from a 
 
 It could be the case that a split decreases entropy in one side and increases in the other, so we want to make sure that we are gaining anything at all in the binary split. Therefore we will perform a weighted average of the entropy of the two child to compare it to the parent. That will let us create an error score <math>\epsilon_j</math> for classifier 'j' on node 'k', with child 'ka' and 'kb':
 
-<math> \epsilon_j = H_k - \frac{\textrm{# examples in ka}}{\textrm{# examples in k}} \cdot H_{ka} - \frac{\textrm{# examples in kb}}{\textrm{# examples in k}} \cdot H{kb} </math>
+<math> \epsilon_j = H_k - \frac{\textrm{# examples in ka}}{\textrm{# examples in k}} \cdot H_{ka} - \frac{\textrm{# examples in kb}}{\textrm{# examples in k}} \cdot H_{kb} </math>
 
 '''Step 4 - Stopping the recursivity'''
 
