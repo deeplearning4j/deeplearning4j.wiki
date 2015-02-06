@@ -85,7 +85,7 @@ Note: we will be using subindex 'm' to refer to ''training examples'' <math>X_m<
 
 AdaBoost "iteratively adds classifiers, each time reweighting the dataset to focus the next classifier on where the current set makes errors" [ [https://alliance.seas.upenn.edu/~cis520/wiki/index.php?n=lectures.boosting UPenn] ]. The iteration will stop when we start overfitting ([http://en.wikipedia.org/wiki/Cross-validation_%28statistics%29 cross-validation]).
 
-'''0. Initialization'''
+'''Step 0 - Initialization'''
 
 Let's define the weights assigned to every training example 'm':
 
@@ -158,29 +158,39 @@ We want to create binary decision trees that we will traverse in a depth-first p
 
 We will create 'Q' different trees with different sources of randomization (namely the ''training set'' and the ''dummy classifiers''), and aggregate all their opinions/outputs in a more informed one. This is a forest of trees.
 
-== Model and Learning ==
+== Model and Learning pseudocode ==
 
 The creation of the tree is an iterative process. Every step, a specific weak classifier is chosen from the available fauna, linked to the node, and then the process is repeated for its child. The particularity of these weak classifiers is that they chop the input hyperspace in two subregions, and every node's child has an easier classification task by looking at its subregion.
 
 As the example in the image above tries to depict ([https://www.youtube.com/watch?v=3kYujfDgmNk video]), every classifier divides the space in two subregions by testing if one particular dimension of the input vector <math>X_{m}</math> satisfies an inequality. Other kinds of decision-making questions could be asked while dealing with categorical segmentations.
 
-'''0. Initialization'''
+'''Step 0 - Initialization'''
 
 Let's define:
 
-<math>h_j(\cdot)</math> as the family of dummy classifiers (which can be updated every iteration)
+<math>h_j(\cdot)</math> as the family of dummy classifiers (which can change every iteration).
 
-<math>S_t</math> as the subspace of <math>X_m</math> assigned to each node
+<math>S_k</math> as the subspace of <math>X</math> assigned to each node 'k'.
 
-We will initialize <math>S_0 = \mathbb{R}^n</math>
+We will also initialize <math>S_0 = \mathbb{R}^n</math> for the root of the tree <math>k = 0</math> to see all the example space <math>X</math>.
 
-'''1. Creating histograms'''
+'''Step 1 - Creating histograms'''
 
-For every weak classifier <math>h_j(\cdot)</math>, we create two histograms reflecting how many examples of every class exists in each of the subspaces.
+Given the need for randomness and the big amount of possible ''weak classifiers'' available, a common practice is to take one ''dimension'' 'n' of 'X' at random, and generate a subset of 'J' ''weak classifiers'' that we are going to select from.
 
-'''2. Choosing the best weak classifier'''
+For every weak classifier <math>h_j(\cdot)</math>, we create two [http://en.wikipedia.org/wiki/Histogram histograms] <math>C_{j1}</math> and <math>C_{j2}</math> reflecting how many examples of every class would be present in every subspace partition, which represents the probability of belonging to every class an example going down this path is estimated to have.
 
-We then calculate how much information each classifier provides by using the [http://en.wikipedia.org/wiki/Information_theory Information Theory] on both histograms, and combining its result. We ideally want to make a weighted average of the information of both histograms so that the tree grows wide. We can use, for example, the proportion of training examples present in each segmentation. We will then take the most performant dummy classifier <math>h_t(\cdot)</math>.
+We then calculate the entropy of both histograms by using [http://en.wikipedia.org/wiki/Information_theory Shannon's Information Theory]:
+
+<math> H_j(C) = E_C[I(c)] = - \sum_c p(c) \cdot log(p(c)) </math>, being <math>p(c)=\frac{number of class 'c' examples}{total examples}</math>
+
+In order to get a score for classifier 'j', we combine the two entropies by:
+
+<math> \epsilon =  </math>
+
+'''Step 2 - Choosing the best weak classifier'''
+
+We ideally want to make a weighted average of the information of both histograms so that the tree grows wide. We can use, for example, the proportion of training examples present in each segmentation. We will then take the most performant dummy classifier <math>h_t(\cdot)</math>.
 
 '''3. Splitting the space in two'''
 
@@ -189,6 +199,14 @@ And finally, the child nodes are called recursively by limiting their histogram 
 When the decision tree is learned, a new example is expected to be classified in <math>O(log(m))</math> time.
 
 == Discussion ==
+
+=== Advantages ===
+
+=== Extensions ===
+
+[http://en.wikipedia.org/wiki/Gini_coefficient Gini index]
+
+=== Limitations ===
 
 Decision trees are fast to traverse, but since no attention is put in the boundary between two classes, its generalization ability is somewhat limited. Moreover, all boundaries are not only linear but parallel to the axis, which can be further limiting.
 
