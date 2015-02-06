@@ -154,57 +154,67 @@ Like ''Boosting'', '''Random Forests''' also bring together ''very dummy classif
 
 == Objective ==
 
-We want to create binary decision trees that we will traverse in a depth-first path until we find a leaf. The leafs will inform us about the probability of our new example 'm' belonging to the different ''classes''.
+We want to create binary decision trees that we will traverse in a depth-first path until we find a leaf. The leafs will inform us about the probability of our new example 'm' belonging to the different ''classes'' 'c'.
 
-We will create 'Q' different trees with different sources of randomization (namely the ''training set'' and the ''dummy classifiers''), and aggregate all their opinions/outputs in a more informed one. This is a forest of trees.
+We will create 'Q' different trees and aggregate all their result in an ''ensemble''. The aggregation of trees is thus called a '''forest'''.
+
+Every tree will differ from the rest because they are created at '''random'''. More precisely, there are typically two sources of randomization: one is their ''training dataset'' (like ''bootstrapping'') and the other is a randomized way of generating ''dummy classifiers''.
 
 == Model and Learning pseudocode ==
 
-The creation of the tree is an iterative process. Every step, a specific weak classifier is chosen from the available fauna, linked to the node, and then the process is repeated for its child. The particularity of these weak classifiers is that they chop the input hyperspace in two subregions, and every node's child has an easier classification task by looking at its subregion.
+The creation of the tree is a ''recursive'' process. In every step, a specific weak classifier is chosen from the generated fauna, linked to the node, and then the process is repeated for each of its child. The particularity of these weak classifiers is that they chop the input hyperspace in two subregions, so every child nodes has an easier classification task than its parent because the subspace to segment is smaller.
 
-As the example in the image above tries to depict ([https://www.youtube.com/watch?v=3kYujfDgmNk video]), every classifier divides the space in two subregions by testing if one particular dimension of the input vector <math>X_{m}</math> satisfies an inequality. Other kinds of decision-making questions could be asked while dealing with categorical segmentations.
+As the example in the image above tries to depict ([https://www.youtube.com/watch?v=3kYujfDgmNk check the explanatory video]), every classifier divides the space in two subregions by testing if one particular dimension of the input vector <math>X_{m}</math> satisfies an inequality. Other kinds of decision-making questions could be asked while dealing with categorical segmentations.
 
 '''Step 0 - Initialization'''
 
 Let's define:
 
-<math>h_j(\cdot)</math> as the family of dummy classifiers (which can change every iteration).
+<math>h_jk(\cdot)</math> as the family of 'J' dummy classifiers generated at node 'k'.
 
-<math>S_k</math> as the subspace of <math>X</math> assigned to each node 'k'.
+<math>S_k</math> as the subspace of 'X' assigned to each node 'k'.
 
-We will also initialize <math>S_0 = \mathbb{R}^n</math> for the root of the tree <math>k = 0</math> to see all the example space <math>X</math>.
+We will also initialize <math>S_0 = \mathbb{R}^n</math> so the root of the tree <math>k = 0</math> has visibility of all the examples <math>X_m</math>. In practice, the training dataset for every tree will be a '''random''' subset of the original database, which adds diversity to the forest.
 
-'''Step 1 - Creating histograms'''
+'''Step 1 - Generating weak classifiers'''
 
-Given the need for randomness and the big amount of possible ''weak classifiers'' available, a common practice is to take one ''dimension'' 'n' of 'X' at random, and generate a subset of 'J' ''weak classifiers'' that we are going to select from.
+There is a lot of possible weak classifiers we can choose from, and we will try to pick the simplest we can think of. A common choice is to check if an input feature 'n' is greater than a specific threshold <math>\gamma_{jn}</math> or not. An efficient way to pick thresholds, for example, is to take them from the examples in the visible subspace <math>S_k</math>.
 
-For every weak classifier <math>h_j(\cdot)</math>, we create two [http://en.wikipedia.org/wiki/Histogram histograms] <math>C_{j1}</math> and <math>C_{j2}</math> reflecting how many examples of every class would be present in every subspace partition, which represents the probability of belonging to every class an example going down this path is estimated to have.
+Choosing the dimension 'n' to check from is done '''randomly''', which helps adding diversity to the forest.
 
-We then calculate the entropy of both histograms by using [http://en.wikipedia.org/wiki/Information_theory Shannon's Information Theory]:
+'''Step 2 - Creating histograms'''
 
-<math> H(C) = E_C[I(c)] = - \sum_c p(c) \cdot log(p(c)) </math>, being <math>p(c)=\frac{\textrm{number of class 'c' examples}}{\textrm{total examples}}</math>
+For every weak classifier <math>h_j(\cdot)</math>, we create the two [http://en.wikipedia.org/wiki/Histogram histograms] out of the two splits that would be created if the weak classifier 'j' was chosen.
 
-In order to get an error <math>\epsilon_j</math> score for classifier 'j', we combine the two entropies by:
+We then calculate the entropy 'H' of each histogram by using [http://en.wikipedia.org/wiki/Information_theory Shannon's Information Theory]:
 
-<math> \epsilon_j = H(C_{j1}) + H(C_{j2}) </math>
+<math> H_k = E[I(S_k)] = - \sum_c p(c_k) \cdot log(p(c_k)) </math>, being <math>p(c)=\frac{\textrm{# of class 'c' examples}}{\textrm{total # of examples}}</math>
+
+'''Step 3 - Choosing best information gain'''
+
+We want the ''entropy'' 'H' to decrease as much as possible when we jump from a node to the next, and we can measure each jump in terms of '''information gain''', which will be the difference of entropy between the two nodes.
+
+It could be the case that a split decreases entropy in one side and increases in the other, so we want to make sure that we are gaining anything at all in the binary split. Therefore we will perform a weighted average of the entropy of the two child to compare it to the parent. That will let us create an error score <math>\epsilon_j</math> for classifier 'j' on node 'k', with child 'ka' and 'kb':
+
+<math> \epsilon_j = H_k - \frac{\textrm{# examples in ka}}{\textrm{# examples in k}} \cdot H_{ka} - \frac{\textrm{# examples in kb}}{\textrm{# examples in k}} \cdot H{kb} </math>
+
+'''Step 4 - Stopping the recursivity'''
+
+There is a number of stop conditions that we can come up with. We want to keep in mind that :
+
+* When the histogram contains only one class (or entropy is close to zero)
+* When no weak classifier is found that provides an information gain (in which case we might want to backtrack a step instead)
+* When the number of examples in the subspace is too small
 
 
+'''Step 5 - Ensembling trees in a forest'''
 
-
-
-'''Step 2 - Choosing the best weak classifier'''
-
-We ideally want to make a weighted average of the information of both histograms so that the tree grows wide. We can use, for example, the proportion of training examples present in each segmentation. We will then take the most performant dummy classifier <math>h_t(\cdot)</math>.
-
-'''3. Splitting the space in two'''
-
-And finally, the child nodes are called recursively by limiting their histogram visibility to one of the subspaces. The recursivity is terminated once only one class is present in the histogram. From the programming perspective it is useful to create two new data sets containing the examples on each subspace. 
-
-When the decision tree is learned, a new example is expected to be classified in <math>O(log(m))</math> time.
 
 == Discussion ==
 
 === Advantages ===
+
+When the decision tree is learned, a new example is expected to be classified in <math>O(log(m))</math> time.
 
 === Extensions ===
 
