@@ -79,51 +79,67 @@ At any given time 'T', the linear combination of ''weak classifiers'' will look 
 
 The trick will be to choose which <math>h_j(\cdot)</math> dummy classifiers to pick (and in which order) and how to come up with the optimal weights <math>\beta_t</math> to combine them.
 
-Note: we will be using subindex 'i' to refer to ''training examples'' <math>X_i</math> and corresponding supervised output <math>Y_i</math>, the subindex 'j' to refer to the given set of <math>h_j(\cdot)</math> weak classifiers, and the subindex 't' to the order in which we pick each <math>h_t(\cdot)</math> classifier for every given iteration 't'.
+Note: we will be using subindex 'm' to refer to ''training examples'' <math>X_m</math> and their corresponding supervised output <math>Y_m</math>, the subindex 'j' to refer to the given set of <math>h_j(\cdot)</math> weak classifiers, and the subindex 't' to the order in which we pick each <math>h_t(\cdot)</math> classifier for every given iteration 't'.
 
-== Learning ==
+== Learning pseudocode ==
 
 AdaBoost "iteratively adds classifiers, each time reweighting the dataset to focus the next classifier on where the current set makes errors" [ [https://alliance.seas.upenn.edu/~cis520/wiki/index.php?n=lectures.boosting UPenn] ]. The iteration will stop when we start overfitting ([http://en.wikipedia.org/wiki/Cross-validation_%28statistics%29 cross-validation]).
 
 '''0. Initialization'''
 
-Let's define the weights assigned to every training example <math>i=1..m</math>:
+Let's define the weights assigned to every training example 'm':
 
-<math>\omega_i=\frac{1}{m}</math>
+<math>\omega_m=\frac{1}{M}</math>
+
+And initialize:
 
 <math>t = 0</math>
 
-'''1. Choosing a new weak classifier'''
+'''Step 1 - Choosing a new weak classifier'''
 
-Given the current weighting of the examples <math>\omega_i</math>, we compute the error <math>\epsilon_j</math> of each remaining weak classifier <math>h_j(\cdot)</math> as:
+Given the current weighting of the examples <math>\omega_m</math>, we compute the error <math>\epsilon_j</math> of each remaining weak classifier <math>h_j(\cdot)</math> as:
 
-<math>\epsilon_j =  \underset{i}{\sum} \omega_i \cdot e^{-Y_i \cdot h_j(Xi)}</math>
+<math>\epsilon_j =  \underset{m}{\sum} \omega_m \cdot e^{-Y_m \cdot h_j(Xm)}</math>
 
-This error function will be <math>\omega_i \cdot e</math> for those misclassified examples and <math>\omega_i \cdot \frac{1}{e}</math> for the rest, all in a weighted average with <math>\omega_i</math>.
+For every ''training example'' 'm',  the error <math>\epsilon_j</math> will be adding <math>e</math> for those misclassified examples and <math>\frac{1}{e}</math> for the correctly classified, all in a weighted average with <math>\omega_m</math>, that will make previously misclassified examples more important.
 
-At time 't', we will pick the classifier 'j' that leads to less error and will name it <math>h_t(\cdot)</math>.
+From all of the <math>\epsilon_j</math> errors, we will choose the classifier 'j' that leads to less error and will name it <math>h_t(\cdot)</math>.
 
-'''2. Adding weak classifier 't' to the ensemble'''
+'''Step 2 - Adding weak classifier <math>h_t(\cdot)</math> to the ensemble'''
 
-We have previously defined the ''ensemble'' raw output (without the final <math>sign(\cdot)</math> function), which gives us:
+We have previously defined the ''ensemble'' raw output (without the final <math>sign(\cdot)</math> function), as:
 
-<math>H_T(X_i) = \underset{t<T}{\sum }\beta_t \cdot h_t(X_i)</math>
+<math>H_T(X_m) = \underset{t<T}{\sum }\beta_t \cdot h_t(X_m)</math>
 
 Now we just have to add the next dummy classifier <math>h_t(\cdot)</math> by:
 
-<math>H_t(X_i) = H_{t-1}(X_i) + \beta_t \cdot h_t(X_i)</math>
+<math>H_t(X_m) = H_{t-1}(X_m) + \beta_t \cdot h_t(X_m)</math>
 
 A good choice of <math>\beta_t</math> being:
 
 <math>\beta_t =\frac{1}{2} \cdot log(\frac{1-\epsilon_t}{\epsilon_t})</math>
 
-'''3. Updating the importance of examples'''
+'''Step 3 - Updating the importance of examples'''
 
-<math>\omega_{i,t+1}=\omega_{i,t}\cdot e^{Y_i \cdot H_t(Xi)}</math>
+<math>\omega_{m,t+1}=\omega_{m,t} \cdot e^{Y_m \cdot sign(H_t(X_m))}</math>
 
 <math>t = t+1</math>
 
 == Discussion ==
+
+=== Advantages ===
+
+''AdaBoost'' was one of the first successes on proving that very ''weak'' (or ''dummy'') classifiers can be aggregated to create a better classifier, that vastly outperforms the ''dummies''.
+
+It is fast to perform thanks to the weakness of the classifiers, their linear aggregation, and the ''feature selection'' done by choosing the most performant ''dummy classifiers''.
+
+=== Extensions ===
+
+There is a great number of [http://en.wikipedia.org/wiki/AdaBoost#Variants variants] out there. Some of them come up with different heuristics for the weights, some others perform some pruning. There is even a variant using Logistic Regression.
+
+=== Limitations ===
+
+The speed of the algorithm comes at a '''generalization''' cost. There is no mathematical framework to analyze the ''overlap'' between ''dummy classifiers'', and the classification gain versus computational complexity plateaus at some point.
 
 == Further reading ==
 
@@ -132,21 +148,21 @@ A good choice of <math>\beta_t</math> being:
 
 = Random Forests =
 
-Like ''Boosting'', '''Random Forests''' also bring together very dummy classifiers <math>h_j(\cdot)</math> and create a hyper-classifier that not only is simple to understand but also fast to run.
+Like ''Boosting'', '''Random Forests''' also bring together ''very dummy classifiers'' <math>h_j(\cdot)</math> and create a hyper-classifier that not only is simple to understand but also fast to run.
 
 [[https://i.imgur.com/JgEW3dl.png|caption]]
 
 == Objective ==
 
-We want to create a binary decision tree (not necessarily balanced) that we will traverse in a depth-first path until we find a leaf. The leafs will tell us what class the system assigns to a new example <math>X_{m}^{unseen}</math>.
+We want to create binary decision trees that we will traverse in a depth-first path until we find a leaf. The leafs will inform us about the probability of our new example 'm' belonging to the different ''classes''.
 
-In general, we want to be able to classify the training set correctly, and we expect the system to have some (normally little though) generalization ability.
+We will create 'Q' different trees with different sources of randomization (namely the ''training set'' and the ''dummy classifiers''), and aggregate all their opinions/outputs in a more informed one. This is a forest of trees.
 
 == Model and Learning ==
 
-The creation of the tree is an iterative process. Every step, a specific weak classifier is chosen from the available fauna, linked to the node, and then the process is repeated for its child. The particularity of these weak classifiers is that they chop the input hyperspace in two regions, and every node's child is assigned to deal with only its assigned subregion, therefore only having visibility of the training examples within that subregion.
+The creation of the tree is an iterative process. Every step, a specific weak classifier is chosen from the available fauna, linked to the node, and then the process is repeated for its child. The particularity of these weak classifiers is that they chop the input hyperspace in two subregions, and every node's child has an easier classification task by looking at its subregion.
 
-As the [https://www.youtube.com/watch?v=3kYujfDgmNk example] in the image above tries to depict, every classifier divides the space in two regions by asking if one particular dimension of the input vector <math>X_{m}^{unseen}</math> satisfies an inequality. Other kinds of decision-making questions could be asked while dealing with categorical segmentations.
+As the example in the image above tries to depict ([https://www.youtube.com/watch?v=3kYujfDgmNk video]), every classifier divides the space in two subregions by testing if one particular dimension of the input vector <math>X_{m}</math> satisfies an inequality. Other kinds of decision-making questions could be asked while dealing with categorical segmentations.
 
 '''0. Initialization'''
 
