@@ -182,11 +182,15 @@ For every weak classifier <math>h_j(\cdot)</math>, we create two [http://en.wiki
 
 We then calculate the entropy of both histograms by using [http://en.wikipedia.org/wiki/Information_theory Shannon's Information Theory]:
 
-<math> H_j(C) = E_C[I(c)] = - \sum_c p(c) \cdot log(p(c)) </math>, being <math>p(c)=\frac{number of class 'c' examples}{total examples}</math>
+<math> H(C) = E_C[I(c)] = - \sum_c p(c) \cdot log(p(c)) </math>, being <math>p(c)=\frac{\textrm{number of class 'c' examples}}{\textrm{total examples}}</math>
 
-In order to get a score for classifier 'j', we combine the two entropies by:
+In order to get an error <math>\epsilon_j</math> score for classifier 'j', we combine the two entropies by:
 
-<math> \epsilon =  </math>
+<math> \epsilon_j = H(C_{j1}) + H(C_{j2}) </math>
+
+
+
+
 
 '''Step 2 - Choosing the best weak classifier'''
 
@@ -203,6 +207,8 @@ When the decision tree is learned, a new example is expected to be classified in
 === Advantages ===
 
 === Extensions ===
+
+pruning - postpruning
 
 [http://en.wikipedia.org/wiki/Gini_coefficient Gini index]
 
