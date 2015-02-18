@@ -1,4 +1,4 @@
-* A REST API to work with SDKs for Python, Roby, JS, etc.
+* A REST API to work with SDKs for Python, Ruby, JS, etc.
 * Benchmarks
 * And plenty of documentation!
 --Japanese, Russian, German, French, Korean, Spanish translations, in roughly that order. 
