@@ -1,9 +1,9 @@
 The Collective Code Construction Contract (C4) is an evolution of the github.com Fork + Pull Model, aimed at providing an optimal collaboration model for open-source software projects. This is revision 1 of the C4 specification.
 
-Name: Deeplearning4j, ND4J & Canova
-Editor: Chris Nicholson <chris@skymind.io>
-State: stable release candidate
-License: Apache 2.0
+* Name: Deeplearning4j, ND4J & Canova
+* Editor: Chris Nicholson <chris@skymind.io>
+* State: stable release candidate
+* License: Apache 2.0
 
 This Specification is open-source software; you can redistribute it and/or modify it under the terms of the Apache Software Foundation 2.0 license.
 
