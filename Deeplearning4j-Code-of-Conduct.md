@@ -5,8 +5,6 @@ Editor: Chris Nicholson <chris@skymind.io>
 State: stable release candidate
 License: Apache 2.0
 
-Copyright (c) 2013-2015 Skymind.
-
 This Specification is open-source software; you can redistribute it and/or modify it under the terms of the Apache Software Foundation 2.0 license.
 
 This Specification is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. 
@@ -106,3 +104,5 @@ C4 is meant to provide a reusable optimal collaboration model for open-source so
 * A new Contributor who makes a correct patch MAY be invited to become a Maintainer.
 * Administrators MAY remove Maintainers who are inactive for an extended period of time, or who repeatedly fail to apply this process accurately.
 * Administrators MAY and SHOULD block or ban "bad actors" who cause stress and pain to others in the project. This should be done after public discussion, with a chance for all parties to speak. A bad actor is someone who repeatedly ignores the rules and culture of the project, who is needlessly argumentative or hostile, or who is offensive, and who is unable to self-correct their behavior when asked to do so by others.
+
+Copyright (c) 2013-2015 Skymind.
