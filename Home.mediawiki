@@ -1,3 +1,5 @@
 [https://github.com/MenuPolis/MLT/wiki Machine Learning Tutorial]
 
 [[Deeplearning4j-Roadmap|Deeplearning4j Roadmap]]
+
+[https://skillcombo.com/topic/deep-learning/ Deep Learning courses]
